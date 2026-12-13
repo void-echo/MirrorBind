@@ -1,0 +1,60 @@
+{
+  "use_potentials": false,
+  "curve": [
+    {
+      "model": "Stock",
+      "pairformer_depth": 0,
+      "apo8_D_flip_mean": 0.5073326426736939,
+      "apo8_D_positive_phi_mean": 0.2543575779440764,
+      "apo8_L_rmsd_median_A": 0.45742696512432013,
+      "apo8_D_rmsd_median_A": 11.558528429165712,
+      "dpeptide21_flip_mean": 0.19776701953835965,
+      "mdm2_tau_ca_mean_deg": 51.024671692474314,
+      "mdm2_vise_mean": 0.4888888888888889
+    },
+    {
+      "model": "Diff-LoRA",
+      "pairformer_depth": 0,
+      "apo8_D_flip_mean": 0.46089266608405116,
+      "apo8_D_positive_phi_mean": 0.35419417771966516,
+      "apo8_L_rmsd_median_A": 0.4496456015147902,
+      "apo8_D_rmsd_median_A": 11.244335202786406,
+      "dpeptide21_flip_mean": 0.23457062987138175,
+      "mdm2_tau_ca_mean_deg": 51.39238123711599,
+      "mdm2_vise_mean": 0.3888888888888889
+    },
+    {
+      "model": "Top16-LoRA",
+      "pairformer_depth": 16,
+      "apo8_D_flip_mean": 0.10858283901932213,
+      "apo8_D_positive_phi_mean": 0.4547103372067488,
+      "apo8_L_rmsd_median_A": 0.45895301294000773,
+      "apo8_D_rmsd_median_A": 11.485413527222054,
+      "dpeptide21_flip_mean": 0.00957049486461251,
+      "mdm2_tau_ca_mean_deg": 48.892752173537936,
+      "mdm2_vise_mean": 0.9555555555555556
+    },
+    {
+      "model": "Top32-LoRA",
+      "pairformer_depth": 32,
+      "apo8_D_flip_mean": 0.019065297968614614,
+      "apo8_D_positive_phi_mean": 0.635688809657528,
+      "apo8_L_rmsd_median_A": 0.5236251888199823,
+      "apo8_D_rmsd_median_A": 11.452628311123089,
+      "dpeptide21_flip_mean": 0.0,
+      "mdm2_tau_ca_mean_deg": 48.037936406509715,
+      "mdm2_vise_mean": 1.0
+    },
+    {
+      "model": "FullTrunk-LoRA",
+      "pairformer_depth": 48,
+      "apo8_D_flip_mean": 0.0291957208415281,
+      "apo8_D_positive_phi_mean": 0.6201573813156775,
+      "apo8_L_rmsd_median_A": 0.4574088953170309,
+      "apo8_D_rmsd_median_A": 11.355474804565572,
+      "dpeptide21_flip_mean": 0.0,
+      "mdm2_tau_ca_mean_deg": 48.10247956504615,
+      "mdm2_vise_mean": 0.9777777777777777
+    }
+  ]
+}

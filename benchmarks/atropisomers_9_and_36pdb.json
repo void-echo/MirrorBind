@@ -1,0 +1,861 @@
+{
+  "clinical": [
+    {
+      "id": "ATROP_01_Sotorasib_KRASG12C",
+      "drug_name": "Sotorasib (AMG 510)",
+      "target": "KRAS_G12C",
+      "pdb_id": "6OIM",
+      "ccd": "MOV",
+      "binding_mode": "covalent_in_crystal_tested_noncovalent",
+      "exp_cliff_ratio": 100.0,
+      "exp_note": "AMG 510 (M)-atropisomer IC50=0.068 uM vs (P)-atropisomer >10 uM (>147x); Lanman et al. J. Med. Chem. 2020, 63, 52-65",
+      "n_sp3_chiral_centers": 1,
+      "pure_axial_zero_sp3": false,
+      "xtal_phi_deg": -85.51,
+      "axis_atoms": [
+        "C10",
+        "C9",
+        "N4",
+        "C8"
+      ]
+    },
+    {
+      "id": "ATROP_02_ARS1620_KRASG12C",
+      "drug_name": "ARS-1620",
+      "target": "KRAS_G12C",
+      "pdb_id": "5V9U",
+      "ccd": "91S",
+      "binding_mode": "covalent_in_crystal_tested_noncovalent",
+      "exp_cliff_ratio": 100.0,
+      "exp_note": "ARS-1620 (S)-atropisomer active vs (R)-atropisomer inactive (>100x); Janes et al. Cell 2018, 172, 578-589",
+      "n_sp3_chiral_centers": 0,
+      "pure_axial_zero_sp3": true,
+      "xtal_phi_deg": 74.93,
+      "axis_atoms": [
+        "C7",
+        "C6",
+        "C5",
+        "C4"
+      ]
+    },
+    {
+      "id": "ATROP_03_Divarasib_KRASG12C",
+      "drug_name": "Divarasib (GDC-6036)",
+      "target": "KRAS_G12C",
+      "pdb_id": "8G9P",
+      "ccd": "YV2",
+      "binding_mode": "covalent_in_crystal_tested_noncovalent",
+      "exp_cliff_ratio": 100.0,
+      "exp_note": "GDC-6036 active atropisomer vs opposite atropisomer (>100x); Purkey et al. ACS Med. Chem. Lett. 2022 / JMC 2023",
+      "n_sp3_chiral_centers": 5,
+      "pure_axial_zero_sp3": false,
+      "xtal_phi_deg": -67.0,
+      "axis_atoms": [
+        "C50",
+        "C49",
+        "C48",
+        "N1"
+      ]
+    },
+    {
+      "id": "ATROP_04_JDQ443_KRASG12C",
+      "drug_name": "Opnurasib (JDQ443)",
+      "target": "KRAS_G12C",
+      "pdb_id": "7R0M",
+      "ccd": "H2T",
+      "binding_mode": "covalent_in_crystal_tested_noncovalent",
+      "exp_cliff_ratio": 100.0,
+      "exp_note": "JDQ443 (aR)-atropisomer vs (aS)-atropisomer (>100x); Weiss et al. Cancer Discovery 2022, 12, 1500-1517",
+      "n_sp3_chiral_centers": 0,
+      "pure_axial_zero_sp3": true,
+      "xtal_phi_deg": 57.18,
+      "axis_atoms": [
+        "C4",
+        "C5",
+        "C7",
+        "C9"
+      ]
+    },
+    {
+      "id": "ATROP_05_MRTX1133_KRASG12D",
+      "drug_name": "MRTX1133",
+      "target": "KRAS_G12D",
+      "pdb_id": "7RPZ",
+      "ccd": "6IC",
+      "binding_mode": "noncovalent",
+      "exp_cliff_ratio": 50.0,
+      "exp_note": "MRTX1133 non-covalent KRAS G12D atropisomer; Wang et al. J. Med. Chem. 2022, 65, 3123-3133",
+      "n_sp3_chiral_centers": 4,
+      "pure_axial_zero_sp3": false,
+      "xtal_phi_deg": -66.8,
+      "axis_atoms": [
+        "C20",
+        "C08",
+        "C06",
+        "C07"
+      ]
+    },
+    {
+      "id": "ATROP_06_BMS986142_BTK",
+      "drug_name": "BMS-986142",
+      "target": "BTK",
+      "pdb_id": "5JRS",
+      "ccd": "6MV",
+      "binding_mode": "noncovalent",
+      "exp_cliff_ratio": 300.0,
+      "exp_note": "BMS-986142 (Ra) BTK IC50=0.5 nM vs (Sa) IC50=150 nM (300x); Watterson et al. J. Med. Chem. 2016, 59, 9173-9200",
+      "n_sp3_chiral_centers": 0,
+      "pure_axial_zero_sp3": true,
+      "xtal_phi_deg": -70.07,
+      "axis_atoms": [
+        "C33",
+        "N28",
+        "C24",
+        "C25"
+      ]
+    },
+    {
+      "id": "ATROP_07_Fenebrutinib_BTK",
+      "drug_name": "Fenebrutinib (GDC-0853)",
+      "target": "BTK",
+      "pdb_id": "5VFI",
+      "ccd": "9AJ",
+      "binding_mode": "noncovalent",
+      "exp_cliff_ratio": 50.0,
+      "exp_note": "Fenebrutinib non-covalent BTK atropisomer; Crawford et al. J. Med. Chem. 2018, 61, 2227-2245",
+      "n_sp3_chiral_centers": 1,
+      "pure_axial_zero_sp3": false,
+      "xtal_phi_deg": 91.66,
+      "axis_atoms": [
+        "C21",
+        "C16",
+        "N15",
+        "C2"
+      ]
+    },
+    {
+      "id": "ATROP_08_S63845_MCL1",
+      "drug_name": "S63845",
+      "target": "MCL1",
+      "pdb_id": "5LOF",
+      "ccd": "70R",
+      "binding_mode": "noncovalent",
+      "exp_cliff_ratio": 100.0,
+      "exp_note": "S63845 MCL-1 (aS)-atropisomer Ki<1.2 nM vs (aR) >100x weaker; Kotschy et al. Nature 2016, 538, 477-482",
+      "n_sp3_chiral_centers": 1,
+      "pure_axial_zero_sp3": false,
+      "xtal_phi_deg": 64.38,
+      "axis_atoms": [
+        "C26",
+        "C25",
+        "C19",
+        "C20"
+      ]
+    },
+    {
+      "id": "ATROP_09_AZD5991_MCL1",
+      "drug_name": "AZD5991",
+      "target": "MCL1",
+      "pdb_id": "6FS0",
+      "ccd": "E4W",
+      "binding_mode": "noncovalent",
+      "exp_cliff_ratio": 100.0,
+      "exp_note": "AZD5991 macrocyclic biaryl MCL-1 (Ra) active vs (Sa) >100x weaker; Tron et al. Nat. Commun. 2018, 9, 5341",
+      "n_sp3_chiral_centers": 0,
+      "pure_axial_zero_sp3": true,
+      "xtal_phi_deg": -73.75,
+      "axis_atoms": [
+        "C29",
+        "C30",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "pure_axial_pdb": [
+    {
+      "pdb_id": "8PA5",
+      "ccd": "XMZ",
+      "lig_name": "3-(3-ethoxy-5-methyl-pyridin-4-yl)-7-propan-2-yl-1~{H}-indole-2-carboxylic acid",
+      "smiles": "CCOc1cncc(C)c1-c1c(C(=O)O)[nH]c2c(C(C)C)cccc12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        9,
+        0,
+        1,
+        19
+      ],
+      "release_date": "2024-06-26",
+      "resolution": 1.1,
+      "target_uniprot": "Q9XAY4",
+      "target_desc": "Beta-lactamase VIM-1",
+      "target_sequence": "MLKVISSLLVYMTASVMAVASPLAHSGEPSGEYPTVNEIPVGEVRLYQIADGVWSHIATQSFDGAVYPSNGLIVRDGDELLLIDTAWGAKNTAALLAEIEKQIGLPVTRAVSTHFHDDRVGGVDVLRAAGVATYASPSTRRLAEAEGNEIPTHSLEGLSSSGDAVRFGPVELFYPGAAHSTDNLVVYVPSANVLYGGCAVHELSSTSAGNVADADLAEWPTSVERIQKHYPEAEVVIPGHGLPGGLDLLQHTANVVKAHKNRSVAE"
+    },
+    {
+      "pdb_id": "5V9U",
+      "ccd": "91S",
+      "lig_name": " (S)-1-{4-[6-chloro-8-fluoro-7-(2-fluoro-6-hydroxyphenyl)quinazolin-4-yl] piperazin-1-yl}propan-1-one",
+      "smiles": "CCC(=O)N1CCN(c2ncnc3c(F)c(-c4c(O)cccc4F)c(Cl)cc23)CC1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        19,
+        21,
+        22,
+        25
+      ],
+      "release_date": "2018-02-07",
+      "resolution": 1.38,
+      "target_uniprot": "P01116",
+      "target_desc": "GTPase KRas",
+      "target_sequence": "GMTEYKLVVVGACGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETSLLDILDTAGQEEYSAMRDQYMRTGEGFLLVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKSDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEK"
+    },
+    {
+      "pdb_id": "7NY9",
+      "ccd": "UV5",
+      "lig_name": "3-[2,6-bis(oxidanylidene)-4-(trifluoromethyl)-5~{H}-pyrimidin-1-yl]-~{N}-methyl-2-pyridin-2-yl-imidazo[1,2-a]pyridine-7-carboxamide",
+      "smiles": "CNC(=O)c1ccn2c(N3C(=O)CC(C(F)(F)F)=NC3=O)c(-c3ccccn3)nc2c1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        9,
+        22,
+        21,
+        0
+      ],
+      "release_date": "2022-11-02",
+      "resolution": 1.6,
+      "target_uniprot": "P54687",
+      "target_desc": "Branched-chain-amino-acid aminotransferase, cytosolic",
+      "target_sequence": "GPGMKDCSNGCSAECTGEGGSKEVVGTFKAKDLIVTPATILKEKPDPNNLVFGTVFTDHMLTVEWSSEFGWEKPHIKPLQNLSLHPGSSALHYAVELFEGLKAFRGVDNKIRLFQPNLNMDRMYRSAVRATLPVFDKEELLECIQQLVKLDQEWVPYSTSASLYIRPTFIGTEPSLGVKKPTKALLFVLLSPVGPYFSSGTFNPVSLWANPKYVRAWKGGTGDCKMGGNYGSSLFAQCEAVDNGCQQVLWLYGEDHQITEVGTMNLFLYWINEDGEEELATPPLDGIILPGVTRRCILDLAHQWGEFKVSERYLTMDDLTTALEGNRVREMFGSGTACVVCPVSDILYKGETIHIPTMENGPKLASRILSKLTDIQYGREERDWTIVLS"
+    },
+    {
+      "pdb_id": "7R0M",
+      "ccd": "H2T",
+      "lig_name": "1-[6-[4-(5-chloranyl-6-methyl-1~{H}-indazol-4-yl)-5-methyl-3-(1-methylindazol-5-yl)pyrazol-1-yl]-2-azaspiro[3.3]heptan-2-yl]propan-1-one",
+      "smiles": "CCC(=O)N1CC2(CC(n3nc(-c4ccc5c(cnn5C)c4)c(-c4c(Cl)c(C)cc5[nH]ncc45)c3C)C2)C1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        19,
+        20,
+        22,
+        3
+      ],
+      "release_date": "2022-04-27",
+      "resolution": 1.611,
+      "target_uniprot": "P01116",
+      "target_desc": "GTPase KRas",
+      "target_sequence": "GMTEYKLVVVGACGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETSLLDILDTAGQEEYSAMRDQYMRTGEGFLLVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKSDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEK"
+    },
+    {
+      "pdb_id": "8HYS",
+      "ccd": "O1O",
+      "lig_name": "1-methyl-3-[2-methyl-6-methylsulfonyl-3-(2-oxidanyl-6-oxidanylidene-cyclohexen-1-yl)carbonyl-phenyl]-6-(trifluoromethyl)pyrimidine-2,4-dione",
+      "smiles": "Cc1c(C(=O)C2=C(O)CCCC2=O)ccc(S(C)(=O)=O)c1-n1c(=O)cc(C(F)(F)F)n(C)c1=O",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        18,
+        24,
+        9,
+        10
+      ],
+      "release_date": "2023-12-20",
+      "resolution": 1.7,
+      "target_uniprot": "P93836",
+      "target_desc": "4-hydroxyphenylpyruvate dioxygenase",
+      "target_sequence": "GSHMVRKNPKSDKFKVKRFHHIEFWCGDATNVARRFSWGLGMRFSAKSDLSTGNMVHASYLLTSGDLRFLFTAPYSPSLSAGEIKPTTTASIPSFDHGSCRSFFSSHGLGVRAVAIEVEDAESAFSISVANGAIPSSPPIVLNEAVTIAEVKLYGDVVLRYVSYKAEDTEKSEFLPGFERVEDASSFPLDYGIRRLDHAVGNVPELGPALTYVAGFTGFHQFAEFTADDVGTAESGLNSAVLASNDEMVLLPINEPVHGTKRKSQIQTYLEHNEGAGLQHLALMSEDIFRTLREMRKRSSIGGFDFMPSPPPTYYQNLKKRVGDVLSDDQIKECEELGILVDRDDQGTLLQIFTKPLGDRPTIFIEIIQRVGCMMKDEEGKAYQSGGCGGFGKGNFSELFKSIEEYEKTLEAKQLVG"
+    },
+    {
+      "pdb_id": "5D48",
+      "ccd": "L96",
+      "lig_name": "3-{5-cyclopropyl-3-(3,5-dimethyl-1H-pyrazol-4-yl)-2-[3-(propan-2-yloxy)phenyl]-1H-indol-1-yl}propanoic acid",
+      "smiles": "Cc1n[nH]c(C)c1-c1c(-c2cccc(OC(C)C)c2)n(CCC(=O)O)c2ccc(C3CC3)cc12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        9,
+        8,
+        7,
+        15
+      ],
+      "release_date": "2016-06-22",
+      "resolution": 1.81,
+      "target_uniprot": "P15090",
+      "target_desc": "Fatty acid-binding protein, adipocyte",
+      "target_sequence": "MGSSHHHHHHSSGLVPRGSHMCDAFVGTWKLVSSENFDDYMKEVGVGFATRKVAGMAKPNMIISVNGDVITIKSESTFKNTEISFILGQEFDEVTADDRKVKSTITLDGGVLVHVQKWDGKSTTIKRKREDDKLVVECVMKGVTSTRVYERA"
+    },
+    {
+      "pdb_id": "5J7G",
+      "ccd": "6GG",
+      "lig_name": "4-({6-[(6-chloro-3-{1-[(4-chlorophenyl)methyl]-4-(4-fluorophenyl)-1H-imidazol-5-yl}-1H-indole-2-carbonyl)oxy]hexyl}amino)-4-oxobutanoic acid",
+      "smiles": "O=C(O)CCC(=O)NCCCCCCOC(=O)c1[nH]c2cc(Cl)ccc2c1-c1c(-c2ccc(F)cc2)ncn1Cc1ccc(Cl)cc1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        28,
+        27,
+        23,
+        24
+      ],
+      "release_date": "2017-05-17",
+      "resolution": 1.85,
+      "target_uniprot": "Q00987",
+      "target_desc": "E3 ubiquitin-protein ligase Mdm2",
+      "target_sequence": "MQIPASEQETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVNQQESSDSGTSVSEN"
+    },
+    {
+      "pdb_id": "8WJY",
+      "ccd": "W9X",
+      "lig_name": "[6-azanyl-5-(2,6-dimethyl-3-oxidanyl-phenyl)-2,3-dimethyl-pyrrolo[2,3-b]pyrazin-7-yl]-(6,7-dihydro-4~{H}-pyrazolo[1,5-a]pyrazin-5-yl)methanone",
+      "smiles": "Cc1ccc(O)c(C)c1-n1c(N)c(C(=O)N2CCn3nccc3C2)c2nc(C)c(C)nc21",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        21,
+        18,
+        15,
+        1
+      ],
+      "release_date": "2023-11-22",
+      "resolution": 1.88,
+      "target_uniprot": "Q99640",
+      "target_desc": "Membrane-associated tyrosine- and threonine-specific cdc2-inhibitory kinase",
+      "target_sequence": "MHHHHHHSSGVDLGTENLYFQSMHQLQPRRVSFRGEASETLQSPGYDPSRPESFFQQSFQRLSRLGHGSYGEVFKVRSKEDGRLYAVKRSMSPFRGPKDRARKLAEVGSHEKVGQHPCCVRLEQAWEEGGILYLQTELCGPSLQQHCEAWGASLPEAQVWGYLRDTLLALAHLHSQGLVHLDVKPANIFLGPRGRCKLGDFGLLVELGTAGAGEVQEGDPRYMAPELLQGSYGTAADVFSLGLTILEVACNMELPHGGEGWQQLRQGYLPPEFTAGLSSELRSVLVMMLEPDPKLRATAEALLALPVLRQP"
+    },
+    {
+      "pdb_id": "4DIJ",
+      "ccd": "BLF",
+      "lig_name": "6-chloro-3-[1-(4-chlorobenzyl)-4-phenyl-1H-imidazol-5-yl]-N-[2-(morpholin-4-yl)ethyl]-1H-indole-2-carboxamide",
+      "smiles": "O=C(NCCN1CCOCC1)c1[nH]c2cc(Cl)ccc2c1-c1c(-c2ccccc2)ncn1Cc1ccc(Cl)cc1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        12,
+        11,
+        7,
+        8
+      ],
+      "release_date": "2012-05-02",
+      "resolution": 1.9,
+      "target_uniprot": "Q00987",
+      "target_desc": "E3 ubiquitin-protein ligase Mdm2",
+      "target_sequence": "GSQIPASEQETLVRPKPELLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVN"
+    },
+    {
+      "pdb_id": "7S1R",
+      "ccd": "85E",
+      "lig_name": "{7-[(5M)-5-(1-cyano-3-fluoronaphthalen-2-yl)-1-methyl-1H-pyrazol-4-yl]-4-oxo-3,4-dihydrophthalazin-1-yl}methanaminium",
+      "smiles": "Cn1ncc(-c2ccc3c(=O)[nH]nc(C[NH3+])c3c2)c1-c1c(F)cc2ccccc2c1C#N",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        0,
+        16,
+        15,
+        13
+      ],
+      "release_date": "2022-01-26",
+      "resolution": 2.1,
+      "target_uniprot": "Q9BQA1",
+      "target_desc": "Methylosome protein 50",
+      "target_sequence": "MHHHHHHHHRKETPPPLVPPAAREWNLPPNAPACMERQLEAARYRSDGALLLGASSLSGRCWAGSLWLFKDPCAAPNEGFCSAGVQTEAGVADLTWVGERGILVASDSGAVELWELDENETLIVSKFCKYEHDDIVSTVSVLSSGTQAVSGSKDICIKVWDLAQQVVLSSYRAHAAQVTCVAASPHKDSVFLSCSEDNRILLWDTRCPKPASQIGCSAPGYLPTSLAWHPQQSEVFVFGDENGTVSLVDTKSTSCVLSSAVHSQCVTGLVFSPHSVPFLASLSEDCSLAVLDSSLSELFRSQAHRDFVRDATWSPLNHSLLTTVGWDHQVVHHVVPTEPLPAPGPASVTE"
+    },
+    {
+      "pdb_id": "8D6E",
+      "ccd": "QGI",
+      "lig_name": "(1P)-2-amino-1-(3-hydroxy-2,6-dimethylphenyl)-5,6-dimethyl-1H-pyrrolo[2,3-b]pyridine-3-carboxamide",
+      "smiles": "Cc1cc2c(C(N)=O)c(N)n(-c3c(C)ccc(O)c3C)c2nc1C",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        11,
+        10,
+        19,
+        7
+      ],
+      "release_date": "2022-07-27",
+      "resolution": 2.15,
+      "target_uniprot": "Q99640",
+      "target_desc": "Membrane-associated tyrosine- and threonine-specific cdc2-inhibitory kinase",
+      "target_sequence": "MHHHHHHSSGVDLGTENLYFQSMHQLQPRRVSFRGEASETLQSPGYDPSRPESFFQQSFQRLSRLGHGSYGEVFKVRSKEDGRLYAVKRSMSPFRGPKDRARKLAEVGSHEKVGQHPCCVRLEQAWEEGGILYLQTELCGPSLQQHCEAWGASLPEAQVWGYLRDTLLALAHLHSQGLVHLDVKPANIFLGPRGRCKLGDFGLLVELGTAGAGEVQEGDPRYMAPELLQGSYGTAADVFSLGLTILEVACNMELPHGGEGWQQLRQGYLPPEFTAGLSSELRSVLVMMLEPDPKLRATAEALLALPVLRQP"
+    },
+    {
+      "pdb_id": "6Q7H",
+      "ccd": "HL8",
+      "lig_name": "1-[2,4-bis(chloranyl)-3-[2-(5-chloranylfuran-2-yl)-5-methyl-4-(trifluoromethyl)imidazol-1-yl]phenyl]azetidine-3-carboxylic acid",
+      "smiles": "Cc1c(C(F)(F)F)nc(-c2ccc(Cl)o2)n1-c1c(Cl)ccc(N2CC(C(=O)O)C2)c1Cl",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 4,
+      "dihedral_atom_idxs": [
+        4,
+        17,
+        14,
+        15
+      ],
+      "release_date": "2019-11-27",
+      "resolution": 2.3,
+      "target_uniprot": "P51449",
+      "target_desc": "Nuclear receptor ROR-γ",
+      "target_sequence": "GPYASLTEIEHLVQSVCKSYRETCQLRLEDLLRQRSNIFSREEVTGYQRKSMWEMWERCAHHLTEAIQYVVEFAKRLSGFMELCQNDQIVLLKAGAMEVVLVRMCRAYNADNRTVFFEGKYGGMELFRALGCSELISSIFDFSHSLSALHFSEDEIALYTALVLINAHRPGLQEKRKVEQLQYNLELAFHHHLSKTHRQSILAKLPPKGKLRSLCSQHVERLQIFQHLHPIVVQAAFP"
+    },
+    {
+      "pdb_id": "5LWS",
+      "ccd": "7B2",
+      "lig_name": "4-[12-[(1-chloranyl-5,6,7-trimethyl-pyrrolo[3,4-d]pyridazin-3-ium-3-yl)methyl]-10,11-dimethyl-3,4,6,7,11-pentazatricyclo[7.3.0.0^{2,6}]dodeca-1(12),2,4,7,9-pentaen-5-yl]-1,2,5-trimethyl-pyrrole-3-carbaldehyde",
+      "smiles": "Cc1c(C=O)c(-c2nnc3c4c(C[n+]5cc6c(C)n(C)c(C)c6c(Cl)n5)n(C)c(C)c4cnn23)c(C)n1C",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        26,
+        29,
+        30,
+        33
+      ],
+      "release_date": "2017-08-09",
+      "resolution": 1.03,
+      "target_uniprot": "P11838",
+      "target_desc": "Endothiapepsin",
+      "target_sequence": "STGSATTTPIDSLDDAYITPVQIGTPAQTLNLDFDTGSSDLWVFSSETTASEVDGQTIYTPSKSTTAKLLSGATWSISYGDGSSSSGDVYTDTVSVGGLTVTGQAVESAKKVSSSFTEDSTIDGLLGLAFSTLNTVSPTQQKTFFDNAKASLDSPVFTADLGYHAPGTYNFGFIDTTAYTGSITYTAVSTKQGFWEWTSTGYAVGSGTFKSTSIDGIADTGTTLLYLPATVVSAYWAQVSGAKSSSSVGGYVFPCSATLPSFTFGVGSARIVIPGDYIDFGPISTGSSSCFGGIQSSAGIGINIFGDVALKAAFVVFNGATTPTLGFASK"
+    },
+    {
+      "pdb_id": "8P95",
+      "ccd": "XA9",
+      "lig_name": "3-(2-ethoxypyridin-3-yl)-7-propan-2-yl-1~{H}-indole-2-carboxylic acid",
+      "smiles": "CCOc1ncccc1-c1c(C(=O)O)[nH]c2c(C(C)C)cccc12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        8,
+        12,
+        13,
+        18
+      ],
+      "release_date": "2024-06-26",
+      "resolution": 1.09,
+      "target_uniprot": "Q9XAY4",
+      "target_desc": "Beta-lactamase VIM-1",
+      "target_sequence": "MLKVISSLLVYMTASVMAVASPLAHSGEPSGEYPTVNEIPVGEVRLYQIADGVWSHIATQSFDGAVYPSNGLIVRDGDELLLIDTAWGAKNTAALLAEIEKQIGLPVTRAVSTHFHDDRVGGVDVLRAAGVATYASPSTRRLAEAEGNEIPTHSLEGLSSSGDAVRFGPVELFYPGAAHSTDNLVVYVPSANVLYGGCAVHELSSTSAGNVADADLAEWPTSVERIQKHYPEAEVVIPGHGLPGGLDLLQHTANVVKAHKNRSVAE"
+    },
+    {
+      "pdb_id": "8XB0",
+      "ccd": "YN8",
+      "lig_name": "7-chloranyl-5-(2-cyclopropylpyridin-3-yl)-8-fluoranyl-2-methyl-pyrazolo[3,4-c]quinolin-4-one",
+      "smiles": "Cn1cc2c(n1)c(=O)n(-c1cccnc1C1CC1)c1cc(Cl)c(F)cc21",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        20,
+        1,
+        4,
+        7
+      ],
+      "release_date": "2024-06-26",
+      "resolution": 1.12,
+      "target_uniprot": "P31153",
+      "target_desc": "S-adenosylmethionine synthase isoform type-2",
+      "target_sequence": "MHHHHHHENLYFQSMNGQLNGFHEAFIEEGTFLFTSESVGEGHPDKICDQISDAVLDAHLQQDPDAKVACETVAKTGMILLAGEITSRAAVDYQKVVREAVKHIGYDDSSKGFDYKTCNVLVALEQQSPDIAQGVHLDRNEEDIGAGDQGLMFGYATDETEECMPLTIVLAHKLNAKLAELRRNGTLPWLRPDSKTQVTVQYMQDRGAVLPIRVHTIVISVQHDEEVCLDEMRDALKEKVIKAVVPAKYLDEDTIYHLQPSGRFVIGGPQGDAGLTGRKIIVDTYGGWGAHGGGAFSGKDYTKVDRSAAYAARWVAKSLVKGGLCRRVLVQVSYAIGVSHPLSISIFHYGTSQKSERELLEIVKKNFDLRPGVIVRDLDLKKPIYQRTAAYGHFGRDSFPWEVPKKLKY"
+    },
+    {
+      "pdb_id": "5IEL",
+      "ccd": "6B9",
+      "lig_name": "2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)-5-[(E)-(sulfanylmethylidene)amino]benzoic acid",
+      "smiles": "O=C(O)c1cc(/N=C/S)ccc1-c1c2ccc(=O)cc-2oc2cc(O)ccc12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        2,
+        11,
+        10,
+        13
+      ],
+      "release_date": "2017-03-08",
+      "resolution": 1.15,
+      "target_uniprot": "P00698",
+      "target_desc": "Lysozyme C",
+      "target_sequence": "KVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWVAWRNRCKGTDVQAWIRGCRL"
+    },
+    {
+      "pdb_id": "7FXW",
+      "ccd": "UB8",
+      "lig_name": "(3M)-5,6-dichloro-3-(2-chlorophenyl)-1H-indole-2-carboxylic acid",
+      "smiles": "O=C(O)c1[nH]c2cc(Cl)c(Cl)cc2c1-c1ccccc1Cl",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        8,
+        7,
+        10,
+        15
+      ],
+      "release_date": "2023-06-14",
+      "resolution": 1.18,
+      "target_uniprot": "P15090",
+      "target_desc": "Fatty acid-binding protein, adipocyte",
+      "target_sequence": "GSHMCDAFVGTWKLVSSENFDDYMKEVGVGFATRKVAGMAKPNMIISVNGDVITIKSESTFKNTEISFILGQEFDEVTADDRKVKSTITLDGGVLVHVQKWDGKSTTIKRKREDDKLVVECVMKGVTSTRVYERA"
+    },
+    {
+      "pdb_id": "5J2X",
+      "ccd": "6DL",
+      "lig_name": "5-(5-Bromo-2,4-dihydroxy-phenyl)-4-(2-fluoro-phenyl)-2,4-dihydro-[1,2,4]triazol-3-one",
+      "smiles": "O=c1[nH]nc(-c2cc(Br)c(O)cc2O)n1-c1ccccc1F",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        4,
+        16,
+        5,
+        6
+      ],
+      "release_date": "2017-12-06",
+      "resolution": 1.22,
+      "target_uniprot": "P07900",
+      "target_desc": "Heat shock protein HSP 90-alpha",
+      "target_sequence": "AVETFAFQAEIAQLMSLIINTFYSNKEIFLRELISNSSDALDKIRYESLTDPSKLDSGKELHINLIPNKQDRTLTIVDTGIGMTKADLINNLGTIAKSGTKAFMEALQAGADISMIGQFGVGFYSAYLVAEKVTVITKHNDDEQYAWESSAGGSFTVRTDTGEPMGRGTKVILHLKEDQTEYLEERRIKEIVKKHSQFIGYPITLFVEK"
+    },
+    {
+      "pdb_id": "4Z93",
+      "ccd": "4LD",
+      "lig_name": "1-(3-cyclopropyl-5-methyl-1H-pyrazol-4-yl)-7-(3,5-dimethyl-1,2-oxazol-4-yl)-8-methoxy-5H-pyrido[4,3-b]indole",
+      "smiles": "COc1cc2c(cc1-c1c(C)noc1C)[nH]c1ccnc(-c3c(C4CC4)n[nH]c3C)c12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        5,
+        13,
+        14,
+        16
+      ],
+      "release_date": "2015-07-01",
+      "resolution": 1.27,
+      "target_uniprot": "O60885",
+      "target_desc": "Bromodomain-containing protein 4",
+      "target_sequence": "KVSEQLKCCSGILKEMFAKKHAAYAWPFYKPVDVEALGLHDYCDIIKHPMDMSTIKSKLEAREYRDAQEFGADVRLMFSNCYKYNPPDHEVVAMARKLQDVFEMRFAKMPDE"
+    },
+    {
+      "pdb_id": "6MOA",
+      "ccd": "JW4",
+      "lig_name": "4-(2-cyclopropyl-7-(6-methylquinolin-5-yl)-1H-benzo[d]imidazol-5-yl)-3,5-dimethylisoxazole",
+      "smiles": "Cc1ccc2ncccc2c1-c1cc(-c2c(C)noc2C)cc2[nH]c(C3CC3)nc12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        20,
+        6,
+        4,
+        3
+      ],
+      "release_date": "2019-01-23",
+      "resolution": 1.271,
+      "target_uniprot": "P25440",
+      "target_desc": "Bromodomain-containing protein 2",
+      "target_sequence": "LSEQLKHCNGILKELLSKKHAAYAWPFYKPVDASALGLHDYHDIIKHPMDLSTVKRKMENRDYRDAQEFAADVRLMFSNCYKYNPPDHDVVAMARKLQDVFEFRYAKMPD"
+    },
+    {
+      "pdb_id": "4RH2",
+      "ccd": "FC9",
+      "lig_name": "2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)-5-[({[1-(4-sulfamoylphenyl)-1H-1,2,3-triazol-4-yl]methyl}carbamothioyl)amino]benzoic acid",
+      "smiles": "NS(=O)(=O)c1ccc(-n2cc(CNC(=S)Nc3ccc(-c4c5ccc(=O)cc-5oc5cc(O)ccc45)c(C(=O)O)c3)nn2)cc1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        24,
+        23,
+        26,
+        31
+      ],
+      "release_date": "2015-11-11",
+      "resolution": 1.3,
+      "target_uniprot": "P00918",
+      "target_desc": "Carbonic anhydrase 2",
+      "target_sequence": "MSHHWGYGKHNGPEHWHKDFPIAKGERQSPVDIDTHTAKYDPSLKPLSVSYDQATSLRILNNGHAFNVEFDDSQDKAVLKGGPLDGTYRLIQFHFHWGSLDGQGSEHTVDKKKYAAELHLVHWNTKYGDFGKAVQQPDGLAVLGIFLKVGSAKPGLQKVVDVLDSIKTKGKSADFTNFDPRGLLPESLDYWTYPGSLTTPPLLECVTWIVLKEPISVSSEQVLKFRKLNFNGEGEPEELMVDNWRPAQPLKNRQIKASFK"
+    },
+    {
+      "pdb_id": "4P5Q",
+      "ccd": "Q0B",
+      "lig_name": "2-amino-1-(2-chlorophenyl)-N-(3-ethoxypropyl)-1H-pyrrolo[2,3-b]quinoxaline-3-carboxamide",
+      "smiles": "CCOCCCNC(=O)c1c(N)n(-c2ccccc2Cl)c2nc3ccccc3nc12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        1,
+        6,
+        7,
+        10
+      ],
+      "release_date": "2014-08-13",
+      "resolution": 1.35,
+      "target_uniprot": "P29320",
+      "target_desc": "Ephrin type-A receptor 3",
+      "target_sequence": "MGSSHHHHHHSSGLVPRGSTQTVHEFAKELDATNISIDKVVGAGEFGEVCSGRLKLPSKKEISVAIKTLKVGYTEKQRRDFLGEASIMGQFDHPNIIRLEGVVTKSKPVMIVTEYMENGSLDSFLRKHDAQFTVIQLVGMLRGIASGMKYLSDMGYVHRDLAARNILINSNLVCKVSDFGLSRVLEDDPEAAYTTRGGKIPIRWTSPEAIAYRKFTSASDVWSYGIVLWEVMSYGERPYWEMSNQDVIKAVDEGYRLPPPMDCPAALYQLMLDCWQKDRNNRPKFEQIVSILDKLIRNPGSLKIITSAAARPSNLLLDQSNVDITTFRTTGDWLNGVWTAHCKEIFTGVEYSSCDTIAKIS"
+    },
+    {
+      "pdb_id": "5J64",
+      "ccd": "6G7",
+      "lig_name": "5-(2,4-dihydroxyphenyl)-4-(2-fluorophenyl)-2,4-dihydro-3H-1,2,4-triazol-3-one",
+      "smiles": "O=c1[nH]nc(-c2ccc(O)cc2O)n1-c1ccccc1F",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        6,
+        5,
+        16,
+        4
+      ],
+      "release_date": "2017-12-06",
+      "resolution": 1.38,
+      "target_uniprot": "P07900",
+      "target_desc": "Heat shock protein HSP 90-alpha",
+      "target_sequence": "DQPMEEEEVETFAFQAEIAQLMSLIINTFYSNKEIFLRELISNSSDALDKIRYESLTDPSKLDSGKELHINLIPNKQDRTLTIVDTGIGMTKADLINNLGTIAKSGTKAFMEALQAGADISMIGQFGVGFYSAYLVAEKVTVITKHNDDEQYAWESSAGGSFTVRTDTGEPMGRGTKVILHLKEDQTEYLEERRIKEIVKKHSQFIGYPITLFVEKERDKEVSDDEAE"
+    },
+    {
+      "pdb_id": "6Y7A",
+      "ccd": "OEH",
+      "lig_name": "[9-[2-carboxy-5-[2-[2-(6-chloranylhexoxy)ethoxy]ethylcarbamoyl]phenyl]-6-(dimethylamino)xanthen-3-ylidene]-dimethyl-azanium",
+      "smiles": "CN(C)c1ccc2c(-c3cc(C(=O)NCCOCCOCCCCCCCl)ccc3C(=O)O)c3ccc(=[N+](C)C)cc-3oc2c1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        26,
+        6,
+        5,
+        4
+      ],
+      "release_date": "2021-03-31",
+      "resolution": 1.4,
+      "target_uniprot": "P0A3G3",
+      "target_desc": "Haloalkane dehalogenase",
+      "target_sequence": "GIGTGFPFDPHYVEVLGERMHYVDVGPRDGTPVLFLHGNPTSSYVWRNIIPHVAPTHRCIAPDLIGMGKSDKPDLGYFFDDHVRFMDAFIEALGLEEVVLVIHDWGSALGFHWAKRNPERVKGIAFMEFIRPIPTWDEWPEFARETFQAFRTTDVGRKLIIDQNVFIEGTLPMGVVRPLTEVEMDHYREPFLNPVDREPLWRFPNELPIAGEPANIVALVEEYMDWLHQSPVPKLLFWGTPGVLIPPAEAARLAKSLPNCKAVDIGPGLNLLQEDNPDLIGSEIARWLSTLEI"
+    },
+    {
+      "pdb_id": "6FVE",
+      "ccd": "6B9",
+      "lig_name": "2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)-5-[(E)-(sulfanylmethylidene)amino]benzoic acid",
+      "smiles": "O=C(O)c1cc(/N=C/S)ccc1-c1c2ccc(=O)cc-2oc2cc(O)ccc12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        2,
+        11,
+        10,
+        13
+      ],
+      "release_date": "2018-06-06",
+      "resolution": 1.41,
+      "target_uniprot": "P14174",
+      "target_desc": "Macrophage migration inhibitory factor",
+      "target_sequence": "PMFIVNTNVPRASVPDGFLSELTQQLAQATGKPPQYIAVHVVPDQLMAFGGSSEPCALCSLHSIGKIGGAQNRSYSKLLCGLLAERLRISPDRVYINYYDMNAANVGWNNSTFA"
+    },
+    {
+      "pdb_id": "8IBQ",
+      "ccd": "OWO",
+      "lig_name": "7-[2-fluoranyl-3-(1,3,5-trimethylpyrazol-4-yl)phenyl]-1~{H}-imidazo[4,5-b]pyridine",
+      "smiles": "Cc1nn(C)c(C)c1-c1cccc(-c2ccnc3nc[nH]c23)c1F",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        6,
+        7,
+        8,
+        17
+      ],
+      "release_date": "2023-10-04",
+      "resolution": 1.45,
+      "target_uniprot": "O60885",
+      "target_desc": "Bromodomain-containing protein 4",
+      "target_sequence": "MNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELP"
+    },
+    {
+      "pdb_id": "8H7B",
+      "ccd": "QHR",
+      "lig_name": "7-[3-(isoquinolin-7-yloxymethyl)-1,5-dimethyl-pyrazol-4-yl]-3-(3-naphthalen-1-yloxypropyl)-1H-indole-2-carboxylic acid",
+      "smiles": "Cc1c(-c2cccc3c(CCCOc4cccc5ccccc45)c(C(=O)O)[nH]c23)c(COc2ccc3ccncc3c2)nn1C",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        26,
+        9,
+        8,
+        24
+      ],
+      "release_date": "2023-02-22",
+      "resolution": 1.4640844632,
+      "target_uniprot": "Q07820",
+      "target_desc": "Induced myeloid leukemia cell differentiation protein Mcl-1",
+      "target_sequence": "SDELYRQSLEIISRYLREQATGAKDTKPMGRSGATSRKALETLRRVGDGVQRNHETAFQGMLRKLDIKNEDDVKSLSRVMIHVFSDGVTNWGRIVTLISFGAFVAKHLKTINQESCIEPLAESITDVLVRTKRDWLVKQRGWDGFVEFFHVE"
+    },
+    {
+      "pdb_id": "7NPC",
+      "ccd": "ULT",
+      "lig_name": "4-[[3-[2-chloranyl-6-(trifluoromethyl)phenyl]-5-(1~{H}-pyrrol-3-yl)-1,2-oxazol-4-yl]methoxy]benzoic acid",
+      "smiles": "O=C(O)c1ccc(OCc2c(-c3c(Cl)cccc3C(F)(F)F)noc2-c2cc[nH]c2)cc1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        17,
+        11,
+        7,
+        6
+      ],
+      "release_date": "2021-06-02",
+      "resolution": 1.47,
+      "target_uniprot": "P51449",
+      "target_desc": "Nuclear receptor ROR-γ",
+      "target_sequence": "TEIEHLVQSVCKSYRETCQLRLEDLLRQRSNIFSREEVTGYQRKSMWEMWERCAHHLTEAIQYVVEFAKRLSGFMELCQNDQIVLLKAGAMEVVLVRMCRAYNADNRTVFFEGKYGGMELFRALGCSELISSIFDFSHSLSALHFSEDEIALYTALVLINAHRPGLQEKRKVEQLQYNLELAFHHHLHKTHRQSILAKLPPKGKLRSLCSQHVERLQIFQHLHPIVVQAAFPPLYKELFS"
+    },
+    {
+      "pdb_id": "1X9Q",
+      "ccd": "FLU",
+      "lig_name": "2-(6-HYDROXY-3-OXO-3H-XANTHEN-9-YL)-BENZOIC ACID",
+      "smiles": "O=C(O)c1ccccc1-c1c2ccc(=O)cc-2oc2cc(O)ccc12",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        13,
+        12,
+        16,
+        21
+      ],
+      "release_date": "2005-03-22",
+      "resolution": 1.5,
+      "target_uniprot": "PDB_1X9Q",
+      "target_desc": "4m5.3 anti-fluorescein single chain antibody fragment",
+      "target_sequence": "AARPDYKDDDDKASDVVMTQTPLSLPVSLGDQASISCRSSQSLVHSNGNTYLRWYLQKPGQSPKVLIYKVSNRVSGVPDRFSGSGSGTDFTLKINRVEAEDLGVYFCSQSTHVPWTFGGGTKLEIKSSADDAKKDAAKKDDAKKDDAKKDGGVKLDETGGGLVQPGGAMKLSCVTSGFTFGHYWMNWVRQSPEKGLEWVAQFRNKPYNYETYYSDSVKGRFTISRDDSKSSVYLQMNNLRVEDTGIYYCTGASYGMEYLGQGTSVTVS"
+    },
+    {
+      "pdb_id": "6GEO",
+      "ccd": "EW2",
+      "lig_name": "2-chloranyl-3-[4-(imidazol-1-ylmethyl)-1-phenyl-pyrazol-3-yl]-1~{H}-indole",
+      "smiles": "Clc1[nH]c2ccccc2c1-c1nn(-c2ccccc2)cc1Cn1ccnc1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        4,
+        3,
+        17,
+        15
+      ],
+      "release_date": "2019-08-07",
+      "resolution": 1.5,
+      "target_uniprot": "P9WPP7",
+      "target_desc": "Mycocyclosin synthase",
+      "target_sequence": "MTATVLLEVPFSARGDRIPDAVAELRTREPIRKVRTITGAEAWLVSSYALCTQVLEDRRFSMKETAAAGAPRLNALTVPPEVVNNMGNIADAGLRKAVMKAITPKAPGLEQFLRDTANSLLDNLITEGAPADLRNDFADPLATALHCKVLGIPQEDGPKLFRSLSIAFMSSADPIPAAKINWDRDIEYMAGILENPNITTGLMGELSRLRKDPAYSHVSDELFATIGVTFFGAGVISTGSFLTTALISLIQRPQLRNLLHEKPELIPAGVEELLRINLSFADGLPRLATADIQVGDVLVRKGELVLVLLEGANFDPEHFPNPGSIELDRPNPTSHLAFGRGQHFCPGSALGRRHAQIGIEALLKKMPGVDLAVPIDQLVWRTRFQRRIPERLPVLW"
+    },
+    {
+      "pdb_id": "7ZIZ",
+      "ccd": "IYL",
+      "lig_name": "[9-[2-carboxy-5-[2-[2-(5-oxidanylpentoxy)ethoxy]ethylcarbamoyl]phenyl]-6-(dimethylamino)xanthen-3-ylidene]-dimethyl-azanium",
+      "smiles": "CN(C)c1ccc2c(-c3cc(C(=O)NCCOCCOCCCCCO)ccc3C(=O)O)c3ccc(=[N+](C)C)cc-3oc2c1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        2,
+        1,
+        9,
+        35
+      ],
+      "release_date": "2023-02-22",
+      "resolution": 1.5,
+      "target_uniprot": "P0A3G3",
+      "target_desc": "Haloalkane dehalogenase",
+      "target_sequence": "GIGTGFPFDPHYVEVLGERMHYVDVGPRDGTPVLFLHGNPTSSYVWRNIIPHVAPTHRCIAPDLIGMGKSDKPDLGYFFDDHVRFMDAFIEALGLEEVVLVIHAWGSALGFHWAKRNPERVKGIAFMEFIRPIPTWDEWPEFARETFQAFRTTDVGRKLIIDQNVFIEGTLPMGVVRPLTEVEMDHYREPFLNPVDREPLWRFPNELPIAGEPANIVALVEEYMDWLHQSPVPKLLFWGTPGVLIPPAEAARLAKSLPNCKAVDIGPGLNLLQEDNPDLIGSEIARWLSTLEI"
+    },
+    {
+      "pdb_id": "8BJU",
+      "ccd": "QT9",
+      "lig_name": "2-(2-methoxyphenyl)-6-[[4-(4-methylpiperazin-1-yl)phenyl]amino]-1-[6-(2-oxidanylpropan-2-yl)pyridin-2-yl]pyrazolo[3,4-d]pyrimidin-3-one",
+      "smiles": "COc1ccccc1-n1c(=O)c2cnc(Nc3ccc(N4CCN(C)CC4)cc3)nc2n1-c1cccc(C(C)(C)O)n1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        7,
+        27,
+        6,
+        1
+      ],
+      "release_date": "2023-05-31",
+      "resolution": 1.53,
+      "target_uniprot": "P30291",
+      "target_desc": "Wee1-like protein kinase",
+      "target_sequence": "MKSRYTTEFHELEKIGSGEFGSVFKCVKRLDGCIYAIKRSKKPLAGSVDEQNALREVYAHAVLGQHSHVVRYFSAWAEDDHMLIQNEYCNGGSLADAISENYRIMSYFKEAELKDLLLQVGRGLRYIHSMSLVHMDIKPSNIFISRTSIPNAASEEGDEDDWASNKVMFKIGDLGHVTRISSPQVEEGDSRFLANEVLQENYTHLPKADIFALALTVVCAAGAEPLPRNGDQWHEIRQGRLPRIPQVLSQEFTELLKVMIHPDPERRPSAMALVKHSVLLSASRK"
+    },
+    {
+      "pdb_id": "1J6Z",
+      "ccd": "RHO",
+      "lig_name": "TETRAMETHYLRHODAMINE-5-MALEIMIDE",
+      "smiles": "CN(C)C1=CCC2=C(c3ccc(N4C(=O)C=CC4=O)cc3C(=O)O)c3ccc(N(C)C)cc3OC2=C1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        3,
+        10,
+        20,
+        21
+      ],
+      "release_date": "2001-08-15",
+      "resolution": 1.54,
+      "target_uniprot": "P68135",
+      "target_desc": "ACTIN ALPHA 1",
+      "target_sequence": "DEDETTALVCDNGSGLVKAGFAGDDAPRAVFPSIVGRPRHQGVMVGMGQKDSYVGDEAQSKRGILTLKYPIEHGIITNWDDMEKIWHHTFYNELRVAPEEHPTLLTEAPLNPKANREKMTQIMFETFNVPAMYVAIQAVLSLYASGRTTGIVLDSGDGVTHNVPIYEGYALPHAIMRLDLAGRDLTDYLMKILTERGYSFVTTAEREIVRDIKEKLCYVALDFENEMATAASSSSLEKSYELPDGQVITIGNERFRCPETLFQPSFIGMESAGIHETTYNSIMKCDIDIRKDLYANNVMSGGTTMYPGIADRMQKEITALAPSTMKIKIIAPPERKYSVWIGGSILASLSTFQQMWITKQEYDEAGPSIVHRKCF"
+    },
+    {
+      "pdb_id": "8SKL",
+      "ccd": "V2O",
+      "lig_name": "5-[1-fluoro-3-hydroxy-7-(3-hydroxy-3-methylbutoxy)naphthalen-2-yl]-1lambda~6~,2,5-thiadiazolidine-1,1,3-trione",
+      "smiles": "CC(C)(O)CCOc1ccc2cc(O)c(N3CC(=O)NS3(=O)=O)c(F)c2c1",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        26,
+        18,
+        1,
+        0
+      ],
+      "release_date": "2023-08-02",
+      "resolution": 1.55,
+      "target_uniprot": "P18031",
+      "target_desc": "Tyrosine-protein phosphatase non-receptor type 1",
+      "target_sequence": "SMEMEKEFEQIDKSGSWAAIYQDIRHEASDFPCRVAKLPKNKNRNRYRDVSPFDHSRIKLHQEDNDYINASLIKMEEAQRSYILTQGPLPNTCGHFWEMVWEQKSRGVVMLNRVMEKGSLKCAQYWPQKEEKEMIFEDTNLKLTLISEDIKSYYTVRQLELENLTTQETREILHFHYTTWPDFGVPESPASFLNFLFKVRESGSLSPEHGPVVVHCSAGIGRSGTFCLADTCLLLMDKRKDPSSVDIKKVLLEMRKFRMGLIQTADQLRFSYLAVIEGAKFIMGDSSVQDQWKELSHEDLEPPPEHIPPPPRPPKRILEPHN"
+    },
+    {
+      "pdb_id": "5H73",
+      "ccd": "7L7",
+      "lig_name": "methyl (2~{Z})-2-cyano-2-[3-(2-fluorophenyl)-4-oxidanylidene-1,3-thiazolidin-2-ylidene]ethanoate",
+      "smiles": "COC(=O)/C(C#N)=C1\\SCC(=O)N1c1ccccc1F",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        17,
+        12,
+        8,
+        7
+      ],
+      "release_date": "2017-07-26",
+      "resolution": 1.58,
+      "target_uniprot": "Q02127",
+      "target_desc": "Dihydroorotate dehydrogenase (quinone), mitochondrial",
+      "target_sequence": "MGHHHHHHHHHHSSGHIDDDDKHMATGDERFYAEHLMPTLQGLLDPESAHRLAVRFTSLGLLPRARFQDSDMLEVRVLGHKFRNPVGIAAGFDKHGEAVDGLYKMGFGFVEIGSVTPKPQEGNPRPRVFRLPEDQAVINRYGFNSHGLSVVEHRLRARQQKQAKLTEDGLPLGVNLGKNKTSVDAAEDYAEGVRVLGPLADYLVVNVSSPNTAGLRSLQGKAELRRLLTKVLQERDGLRRVHRPAVLVKIAPDLTSQDKEDIASVVKELGIDGLIVTNTTVSRPAGLQGALRSETGGLSGKPLRDLSTQTIREMYALTQGRVPIIGVGGVSSGQDALEKIRAGASLVQLYTALTFWGPPVVGKVKRELEALLKEQGFGGVTDAIGADHRR"
+    },
+    {
+      "pdb_id": "7X5W",
+      "ccd": "9US",
+      "lig_name": "1,5-dimethyl-3-naphthalen-1-yl-6-(2-oxidanyl-6-oxidanylidene-cyclohexen-1-yl)carbonyl-quinazoline-2,4-dione",
+      "smiles": "Cc1c(C(=O)C2=C(O)CCCC2=O)ccc2c1c(=O)n(-c1cccc3ccccc13)c(=O)n2C",
+      "n_chiral_sp3": 0,
+      "n_ortho_subs": 3,
+      "dihedral_atom_idxs": [
+        6,
+        1,
+        28,
+        14
+      ],
+      "release_date": "2022-06-01",
+      "resolution": 1.598,
+      "target_uniprot": "P93836",
+      "target_desc": "4-hydroxyphenylpyruvate dioxygenase",
+      "target_sequence": "GSHMVRKNPKSDKFKVKRFHHIEFWCGDATNVARRFSWGLGMRFSAKSDLSTGNMVHASYLLTSGDLRFLFTAPYSPSLSAGEIKPTTTASIPSFDHGSCRSFFSSHGLGVRAVAIEVEDAESAFSISVANGAIPSSPPIVLNEAVTIAEVKLYGDVVLRYVSYKAEDTEKSEFLPGFERVEDASSFPLDYGIRRLDHAVGNVPELGPALTYVAGFTGFHQFAEFTADDVGTAESGLNSAVLASNDEMVLLPINEPVHGTKRKSQIQTYLEHNEGAGLQHLALMSEDIFRTLREMRKRSSIGGFDFMPSPPPTYYQNLKKRVGDVLSDDQIKECEELGILVDRDDQGTLLQIFTKPLGDRPTIFIEIIQRVGCMMKDEEGKAYQSGGCGGFGKGNFSELFKSIEEYEKTLEAKQLVG"
+    }
+  ]
+}

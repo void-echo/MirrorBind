@@ -1,0 +1,12 @@
+# Boltz-2, MirrorBind-Aff and evaluation. Use Python 3.11.
+# Install a CUDA build of PyTorch before running GPU inference.
+torch>=2.2
+boltz==2.2.1
+numpy>=1.26,<2
+scipy==1.13.1
+gemmi==0.6.5
+rdkit>=2024.9
+posebusters==0.6.5
+matplotlib>=3.8
+PyYAML==6.0.2
+# Optional Protenix backend in a separate environment (see README).

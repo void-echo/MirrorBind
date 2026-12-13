@@ -1,0 +1,2347 @@
+{
+  "complexes": [
+    {
+      "pdb_id": "1CZQ",
+      "resolution": 1.5,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "1999-10-13T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": null,
+      "receptor_desc": "FUSION PROTEIN BETWEEN THE HYDROPHOBIC POCKET OF HIV GP41 AND GCN4-PIQI",
+      "receptor_seq": "RMKQIEDKIEEIESKQKKIENEIARIKKLLQLTVWGIKQLQARIL",
+      "peptide_chain": "D",
+      "peptide_desc": "D-PEPTIDE INHIBITOR",
+      "peptide_monomers": [
+        "GLY",
+        "DAL",
+        "DCY",
+        "DGL",
+        "DAL",
+        "DAR",
+        "DHI",
+        "DAR",
+        "DGL",
+        "DTR",
+        "DAL",
+        "DTR",
+        "DLE",
+        "DCY",
+        "DAL",
+        "DAL"
+      ],
+      "peptide_seq_1l": "GACEARHREWAWLCAA",
+      "peptide_len": 16,
+      "peptide_n_d": 15,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 1,
+      "peptide_modifications": [
+        {
+          "position": 2,
+          "ccd": "DAL"
+        },
+        {
+          "position": 3,
+          "ccd": "DCY"
+        },
+        {
+          "position": 4,
+          "ccd": "DGL"
+        },
+        {
+          "position": 5,
+          "ccd": "DAL"
+        },
+        {
+          "position": 6,
+          "ccd": "DAR"
+        },
+        {
+          "position": 7,
+          "ccd": "DHI"
+        },
+        {
+          "position": 8,
+          "ccd": "DAR"
+        },
+        {
+          "position": 9,
+          "ccd": "DGL"
+        },
+        {
+          "position": 10,
+          "ccd": "DTR"
+        },
+        {
+          "position": 11,
+          "ccd": "DAL"
+        },
+        {
+          "position": 12,
+          "ccd": "DTR"
+        },
+        {
+          "position": 13,
+          "ccd": "DLE"
+        },
+        {
+          "position": 14,
+          "ccd": "DCY"
+        },
+        {
+          "position": 15,
+          "ccd": "DAL"
+        },
+        {
+          "position": 16,
+          "ccd": "DAL"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": true,
+      "receptor_cluster": "P03069"
+    },
+    {
+      "pdb_id": "2Q3I",
+      "resolution": 1.5,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2007-06-12T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "A3F986",
+      "receptor_desc": "Fusion protein between the Coiled-Coil pocket of HIV GP41 and gcn4-PIQI",
+      "receptor_seq": "RMKQIEDKIEEIESKQKKIENEIARIKKLLQLTVWGIKQLQARIL",
+      "peptide_chain": "D",
+      "peptide_desc": "D-peptide",
+      "peptide_monomers": [
+        "GLY",
+        "DAL",
+        "DCY",
+        "GLY",
+        "DLE",
+        "GLY",
+        "DGN",
+        "DGL",
+        "DGL",
+        "DTR",
+        "DPN",
+        "DTR",
+        "DLE",
+        "DCY",
+        "DAL",
+        "DAL"
+      ],
+      "peptide_seq_1l": "GACGLGQEEWFWLCAA",
+      "peptide_len": 16,
+      "peptide_n_d": 13,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 3,
+      "peptide_modifications": [
+        {
+          "position": 2,
+          "ccd": "DAL"
+        },
+        {
+          "position": 3,
+          "ccd": "DCY"
+        },
+        {
+          "position": 5,
+          "ccd": "DLE"
+        },
+        {
+          "position": 7,
+          "ccd": "DGN"
+        },
+        {
+          "position": 8,
+          "ccd": "DGL"
+        },
+        {
+          "position": 9,
+          "ccd": "DGL"
+        },
+        {
+          "position": 10,
+          "ccd": "DTR"
+        },
+        {
+          "position": 11,
+          "ccd": "DPN"
+        },
+        {
+          "position": 12,
+          "ccd": "DTR"
+        },
+        {
+          "position": 13,
+          "ccd": "DLE"
+        },
+        {
+          "position": 14,
+          "ccd": "DCY"
+        },
+        {
+          "position": 15,
+          "ccd": "DAL"
+        },
+        {
+          "position": 16,
+          "ccd": "DAL"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": true,
+      "receptor_cluster": "P03069"
+    },
+    {
+      "pdb_id": "3MGN",
+      "resolution": 1.4,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2011-03-02T00:00:00Z",
+      "receptor_chain": "D",
+      "receptor_uniprot": null,
+      "receptor_desc": "IQN17",
+      "receptor_seq": "RMKQIEDKIEEIESKQKKIENEIARIKKLLQLTVWGIKQLQARIL",
+      "peptide_chain": "G",
+      "peptide_desc": "D-PEPTIDE INHIBITOR PIE71",
+      "peptide_monomers": [
+        "DLY",
+        "GLY",
+        "DPN",
+        "DVA",
+        "DCY",
+        "DPR",
+        "DPR",
+        "DGL",
+        "DTR",
+        "DAR",
+        "DTR",
+        "DLE",
+        "DCY",
+        "DAS",
+        "DLE"
+      ],
+      "peptide_seq_1l": "KGFVCPPEWRWLCDL",
+      "peptide_len": 15,
+      "peptide_n_d": 14,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 1,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DLY"
+        },
+        {
+          "position": 3,
+          "ccd": "DPN"
+        },
+        {
+          "position": 4,
+          "ccd": "DVA"
+        },
+        {
+          "position": 5,
+          "ccd": "DCY"
+        },
+        {
+          "position": 6,
+          "ccd": "DPR"
+        },
+        {
+          "position": 7,
+          "ccd": "DPR"
+        },
+        {
+          "position": 8,
+          "ccd": "DGL"
+        },
+        {
+          "position": 9,
+          "ccd": "DTR"
+        },
+        {
+          "position": 10,
+          "ccd": "DAR"
+        },
+        {
+          "position": 11,
+          "ccd": "DTR"
+        },
+        {
+          "position": 12,
+          "ccd": "DLE"
+        },
+        {
+          "position": 13,
+          "ccd": "DCY"
+        },
+        {
+          "position": 14,
+          "ccd": "DAS"
+        },
+        {
+          "position": 15,
+          "ccd": "DLE"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE",
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": true,
+      "receptor_cluster": "P03069"
+    },
+    {
+      "pdb_id": "6PSA",
+      "resolution": 1.3,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2020-02-05T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "P03069",
+      "receptor_desc": "IQN17",
+      "receptor_seq": "RMKQIEDKIEEIESKQKKIENEIARIKKLLQLTVWGIKQLRARIL",
+      "peptide_chain": "H",
+      "peptide_desc": "PIE12 D-peptide",
+      "peptide_monomers": [
+        "DLY",
+        "GLY",
+        "DHI",
+        "DPR",
+        "DCY",
+        "DAS",
+        "DTY",
+        "DPR",
+        "DGL",
+        "DTR",
+        "DGN",
+        "DTR",
+        "DLE",
+        "DCY",
+        "DGL",
+        "DLE"
+      ],
+      "peptide_seq_1l": "KGHPCDYPEWQWLCEL",
+      "peptide_len": 16,
+      "peptide_n_d": 15,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 1,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DLY"
+        },
+        {
+          "position": 3,
+          "ccd": "DHI"
+        },
+        {
+          "position": 4,
+          "ccd": "DPR"
+        },
+        {
+          "position": 5,
+          "ccd": "DCY"
+        },
+        {
+          "position": 6,
+          "ccd": "DAS"
+        },
+        {
+          "position": 7,
+          "ccd": "DTY"
+        },
+        {
+          "position": 8,
+          "ccd": "DPR"
+        },
+        {
+          "position": 9,
+          "ccd": "DGL"
+        },
+        {
+          "position": 10,
+          "ccd": "DTR"
+        },
+        {
+          "position": 11,
+          "ccd": "DGN"
+        },
+        {
+          "position": 12,
+          "ccd": "DTR"
+        },
+        {
+          "position": 13,
+          "ccd": "DLE"
+        },
+        {
+          "position": 14,
+          "ccd": "DCY"
+        },
+        {
+          "position": 15,
+          "ccd": "DGL"
+        },
+        {
+          "position": 16,
+          "ccd": "DLE"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE",
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": true,
+      "receptor_cluster": "P03069"
+    },
+    {
+      "pdb_id": "7YH8",
+      "resolution": 2.2,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2023-07-19T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": null,
+      "receptor_desc": "L-19437",
+      "receptor_seq": "LPVEKIIREAKKILDELLKRGLIDPELARIAREVLERARKLGNEEAARFVLELIERLRRELS",
+      "peptide_chain": "B",
+      "peptide_desc": "D-Pep-1",
+      "peptide_monomers": [
+        "DAS",
+        "DGL",
+        "DHI",
+        "DGL",
+        "DLE",
+        "DLE",
+        "DGL",
+        "DTH",
+        "DAL",
+        "DAL",
+        "DAR",
+        "DTR",
+        "DPN",
+        "DTY",
+        "DGL",
+        "DIL",
+        "DAL",
+        "DLY",
+        "DAR"
+      ],
+      "peptide_seq_1l": "DEHELLETAARWFYEIAKR",
+      "peptide_len": 19,
+      "peptide_n_d": 19,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DAS"
+        },
+        {
+          "position": 2,
+          "ccd": "DGL"
+        },
+        {
+          "position": 3,
+          "ccd": "DHI"
+        },
+        {
+          "position": 4,
+          "ccd": "DGL"
+        },
+        {
+          "position": 5,
+          "ccd": "DLE"
+        },
+        {
+          "position": 6,
+          "ccd": "DLE"
+        },
+        {
+          "position": 7,
+          "ccd": "DGL"
+        },
+        {
+          "position": 8,
+          "ccd": "DTH"
+        },
+        {
+          "position": 9,
+          "ccd": "DAL"
+        },
+        {
+          "position": 10,
+          "ccd": "DAL"
+        },
+        {
+          "position": 11,
+          "ccd": "DAR"
+        },
+        {
+          "position": 12,
+          "ccd": "DTR"
+        },
+        {
+          "position": 13,
+          "ccd": "DPN"
+        },
+        {
+          "position": 14,
+          "ccd": "DTY"
+        },
+        {
+          "position": 15,
+          "ccd": "DGL"
+        },
+        {
+          "position": 16,
+          "ccd": "DIL"
+        },
+        {
+          "position": 17,
+          "ccd": "DAL"
+        },
+        {
+          "position": 18,
+          "ccd": "DLY"
+        },
+        {
+          "position": 19,
+          "ccd": "DAR"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "CLUST_7YH8"
+    },
+    {
+      "pdb_id": "3IWY",
+      "resolution": 1.93,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2010-04-21T00:00:00Z",
+      "receptor_chain": "C",
+      "receptor_uniprot": "Q00987",
+      "receptor_desc": "E3 ubiquitin-protein ligase Mdm2",
+      "receptor_seq": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+      "peptide_chain": "D",
+      "peptide_desc": "D-peptide inhibitor",
+      "peptide_monomers": [
+        "DAS",
+        "DTR",
+        "DTR",
+        "DPR",
+        "DLE",
+        "DAL",
+        "DPN",
+        "DGL",
+        "DAL",
+        "DLE",
+        "DLE",
+        "DAR"
+      ],
+      "peptide_seq_1l": "DWWPLAFEALLR",
+      "peptide_len": 12,
+      "peptide_n_d": 12,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DAS"
+        },
+        {
+          "position": 2,
+          "ccd": "DTR"
+        },
+        {
+          "position": 3,
+          "ccd": "DTR"
+        },
+        {
+          "position": 4,
+          "ccd": "DPR"
+        },
+        {
+          "position": 5,
+          "ccd": "DLE"
+        },
+        {
+          "position": 6,
+          "ccd": "DAL"
+        },
+        {
+          "position": 7,
+          "ccd": "DPN"
+        },
+        {
+          "position": 8,
+          "ccd": "DGL"
+        },
+        {
+          "position": 9,
+          "ccd": "DAL"
+        },
+        {
+          "position": 10,
+          "ccd": "DLE"
+        },
+        {
+          "position": 11,
+          "ccd": "DLE"
+        },
+        {
+          "position": 12,
+          "ccd": "DAR"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q00987"
+    },
+    {
+      "pdb_id": "6Y0X",
+      "resolution": 2.425,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2021-02-17T00:00:00Z",
+      "receptor_chain": "D",
+      "receptor_uniprot": "A0A0S4TLR1",
+      "receptor_desc": "Fucose-binding lectin protein",
+      "receptor_seq": "MSSVQTAATSWGTVPSIRVYTANNGKITERCWDGKGWYTGAFNEPGDNVSVTSWLVGSAIHIRVYASTGTTTTEWCWDGNGWTKGAYTATN",
+      "peptide_chain": "M",
+      "peptide_desc": "SB6",
+      "peptide_monomers": [
+        "DLY",
+        "DTY",
+        "DLY",
+        "DLY",
+        "DAL",
+        "DLE",
+        "DLY",
+        "DLY",
+        "DLE",
+        "DAL",
+        "DLY",
+        "DLE"
+      ],
+      "peptide_seq_1l": "KYKKALKKLAKL",
+      "peptide_len": 12,
+      "peptide_n_d": 12,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DLY"
+        },
+        {
+          "position": 2,
+          "ccd": "DTY"
+        },
+        {
+          "position": 3,
+          "ccd": "DLY"
+        },
+        {
+          "position": 4,
+          "ccd": "DLY"
+        },
+        {
+          "position": 5,
+          "ccd": "DAL"
+        },
+        {
+          "position": 6,
+          "ccd": "DLE"
+        },
+        {
+          "position": 7,
+          "ccd": "DLY"
+        },
+        {
+          "position": 8,
+          "ccd": "DLY"
+        },
+        {
+          "position": 9,
+          "ccd": "DLE"
+        },
+        {
+          "position": 10,
+          "ccd": "DAL"
+        },
+        {
+          "position": 11,
+          "ccd": "DLY"
+        },
+        {
+          "position": 12,
+          "ccd": "DLE"
+        }
+      ],
+      "peptide_has_caps": [
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "A0A0S4TLR1"
+    },
+    {
+      "pdb_id": "8F0Z",
+      "resolution": 1.61,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2023-02-15T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "Q00987",
+      "receptor_desc": "E3 ubiquitin-protein ligase Mdm2",
+      "receptor_seq": "SQIPASEQETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVN",
+      "peptide_chain": "B",
+      "peptide_desc": "H101",
+      "peptide_monomers": [
+        "DAS",
+        "DPR",
+        "DAL",
+        "DHI",
+        "DTR",
+        "DTY",
+        "DCY",
+        "DAS",
+        "DPN",
+        "DAL",
+        "DAL",
+        "DGN",
+        "DVA",
+        "DCY",
+        "DSG",
+        "DPN",
+        "DSN"
+      ],
+      "peptide_seq_1l": "DPAHWYCDFAAQVCNFS",
+      "peptide_len": 17,
+      "peptide_n_d": 17,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DAS"
+        },
+        {
+          "position": 2,
+          "ccd": "DPR"
+        },
+        {
+          "position": 3,
+          "ccd": "DAL"
+        },
+        {
+          "position": 4,
+          "ccd": "DHI"
+        },
+        {
+          "position": 5,
+          "ccd": "DTR"
+        },
+        {
+          "position": 6,
+          "ccd": "DTY"
+        },
+        {
+          "position": 7,
+          "ccd": "DCY"
+        },
+        {
+          "position": 8,
+          "ccd": "DAS"
+        },
+        {
+          "position": 9,
+          "ccd": "DPN"
+        },
+        {
+          "position": 10,
+          "ccd": "DAL"
+        },
+        {
+          "position": 11,
+          "ccd": "DAL"
+        },
+        {
+          "position": 12,
+          "ccd": "DGN"
+        },
+        {
+          "position": 13,
+          "ccd": "DVA"
+        },
+        {
+          "position": 14,
+          "ccd": "DCY"
+        },
+        {
+          "position": 15,
+          "ccd": "DSG"
+        },
+        {
+          "position": 16,
+          "ccd": "DPN"
+        },
+        {
+          "position": 17,
+          "ccd": "DSN"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE",
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q00987"
+    },
+    {
+      "pdb_id": "8F10",
+      "resolution": 1.28,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2023-02-15T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "Q00987",
+      "receptor_desc": "E3 ubiquitin-protein ligase Mdm2",
+      "receptor_seq": "SQIPASEQETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVN",
+      "peptide_chain": "B",
+      "peptide_desc": "H102",
+      "peptide_monomers": [
+        "DAS",
+        "DPR",
+        "DAL",
+        "DTR",
+        "DSG",
+        "DHI",
+        "DCY",
+        "DGL",
+        "DTY",
+        "DAL",
+        "DAL",
+        "DPN",
+        "DVA",
+        "DCY",
+        "DSN",
+        "DGL",
+        "DVA"
+      ],
+      "peptide_seq_1l": "DPAWNHCEYAAFVCSEV",
+      "peptide_len": 17,
+      "peptide_n_d": 17,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DAS"
+        },
+        {
+          "position": 2,
+          "ccd": "DPR"
+        },
+        {
+          "position": 3,
+          "ccd": "DAL"
+        },
+        {
+          "position": 4,
+          "ccd": "DTR"
+        },
+        {
+          "position": 5,
+          "ccd": "DSG"
+        },
+        {
+          "position": 6,
+          "ccd": "DHI"
+        },
+        {
+          "position": 7,
+          "ccd": "DCY"
+        },
+        {
+          "position": 8,
+          "ccd": "DGL"
+        },
+        {
+          "position": 9,
+          "ccd": "DTY"
+        },
+        {
+          "position": 10,
+          "ccd": "DAL"
+        },
+        {
+          "position": 11,
+          "ccd": "DAL"
+        },
+        {
+          "position": 12,
+          "ccd": "DPN"
+        },
+        {
+          "position": 13,
+          "ccd": "DVA"
+        },
+        {
+          "position": 14,
+          "ccd": "DCY"
+        },
+        {
+          "position": 15,
+          "ccd": "DSN"
+        },
+        {
+          "position": 16,
+          "ccd": "DGL"
+        },
+        {
+          "position": 17,
+          "ccd": "DVA"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE",
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q00987"
+    },
+    {
+      "pdb_id": "4GLN",
+      "resolution": 1.6,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2012-09-05T00:00:00Z",
+      "receptor_chain": "F",
+      "receptor_uniprot": "P15692",
+      "receptor_desc": "Vascular endothelial growth factor A",
+      "receptor_seq": "GQNHHEVVKFMDVYQRSYCHPIETLVDIFQEYPDEIEYIFKPSCVPLMRCGGCCNDEGLECVPTEESNITMQIMRIKPHQGQHIGEMSFLQHNKCECRPKKD",
+      "peptide_chain": "D",
+      "peptide_desc": "D-RFX001",
+      "peptide_monomers": [
+        "DTH",
+        "DTY",
+        "DLY",
+        "DLE",
+        "DIL",
+        "DLE",
+        "DSG",
+        "GLY",
+        "DLY",
+        "DTH",
+        "DLE",
+        "DLY",
+        "GLY",
+        "DGL",
+        "DTH",
+        "DTH",
+        "DTH",
+        "DGL",
+        "DAL",
+        "DVA",
+        "DAS",
+        "DVA",
+        "DPN",
+        "DAS",
+        "DAL",
+        "DPN",
+        "DAS",
+        "DVA",
+        "DPN",
+        "DPN",
+        "DVA",
+        "DTY",
+        "DAL",
+        "DAL",
+        "DSN",
+        "DSG",
+        "DPN",
+        "DSN",
+        "DAS",
+        "DPN",
+        "DAS",
+        "DAS",
+        "DTR",
+        "DTH",
+        "DTY",
+        "DAS",
+        "DAS",
+        "DAL",
+        "DTH",
+        "DLY",
+        "DTH",
+        "DPN",
+        "DTH",
+        "DVA",
+        "DTH",
+        "DGL"
+      ],
+      "peptide_seq_1l": "TYKLILNGKTLKGETTTEAVDVFDAFDVFFVYAASNFSDFDDWTYDDATKTFTVTE",
+      "peptide_len": 56,
+      "peptide_n_d": 54,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 2,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DTH"
+        },
+        {
+          "position": 2,
+          "ccd": "DTY"
+        },
+        {
+          "position": 3,
+          "ccd": "DLY"
+        },
+        {
+          "position": 4,
+          "ccd": "DLE"
+        },
+        {
+          "position": 5,
+          "ccd": "DIL"
+        },
+        {
+          "position": 6,
+          "ccd": "DLE"
+        },
+        {
+          "position": 7,
+          "ccd": "DSG"
+        },
+        {
+          "position": 9,
+          "ccd": "DLY"
+        },
+        {
+          "position": 10,
+          "ccd": "DTH"
+        },
+        {
+          "position": 11,
+          "ccd": "DLE"
+        },
+        {
+          "position": 12,
+          "ccd": "DLY"
+        },
+        {
+          "position": 14,
+          "ccd": "DGL"
+        },
+        {
+          "position": 15,
+          "ccd": "DTH"
+        },
+        {
+          "position": 16,
+          "ccd": "DTH"
+        },
+        {
+          "position": 17,
+          "ccd": "DTH"
+        },
+        {
+          "position": 18,
+          "ccd": "DGL"
+        },
+        {
+          "position": 19,
+          "ccd": "DAL"
+        },
+        {
+          "position": 20,
+          "ccd": "DVA"
+        },
+        {
+          "position": 21,
+          "ccd": "DAS"
+        },
+        {
+          "position": 22,
+          "ccd": "DVA"
+        },
+        {
+          "position": 23,
+          "ccd": "DPN"
+        },
+        {
+          "position": 24,
+          "ccd": "DAS"
+        },
+        {
+          "position": 25,
+          "ccd": "DAL"
+        },
+        {
+          "position": 26,
+          "ccd": "DPN"
+        },
+        {
+          "position": 27,
+          "ccd": "DAS"
+        },
+        {
+          "position": 28,
+          "ccd": "DVA"
+        },
+        {
+          "position": 29,
+          "ccd": "DPN"
+        },
+        {
+          "position": 30,
+          "ccd": "DPN"
+        },
+        {
+          "position": 31,
+          "ccd": "DVA"
+        },
+        {
+          "position": 32,
+          "ccd": "DTY"
+        },
+        {
+          "position": 33,
+          "ccd": "DAL"
+        },
+        {
+          "position": 34,
+          "ccd": "DAL"
+        },
+        {
+          "position": 35,
+          "ccd": "DSN"
+        },
+        {
+          "position": 36,
+          "ccd": "DSG"
+        },
+        {
+          "position": 37,
+          "ccd": "DPN"
+        },
+        {
+          "position": 38,
+          "ccd": "DSN"
+        },
+        {
+          "position": 39,
+          "ccd": "DAS"
+        },
+        {
+          "position": 40,
+          "ccd": "DPN"
+        },
+        {
+          "position": 41,
+          "ccd": "DAS"
+        },
+        {
+          "position": 42,
+          "ccd": "DAS"
+        },
+        {
+          "position": 43,
+          "ccd": "DTR"
+        },
+        {
+          "position": 44,
+          "ccd": "DTH"
+        },
+        {
+          "position": 45,
+          "ccd": "DTY"
+        },
+        {
+          "position": 46,
+          "ccd": "DAS"
+        },
+        {
+          "position": 47,
+          "ccd": "DAS"
+        },
+        {
+          "position": 48,
+          "ccd": "DAL"
+        },
+        {
+          "position": 49,
+          "ccd": "DTH"
+        },
+        {
+          "position": 50,
+          "ccd": "DLY"
+        },
+        {
+          "position": 51,
+          "ccd": "DTH"
+        },
+        {
+          "position": 52,
+          "ccd": "DPN"
+        },
+        {
+          "position": 53,
+          "ccd": "DTH"
+        },
+        {
+          "position": 54,
+          "ccd": "DVA"
+        },
+        {
+          "position": 55,
+          "ccd": "DTH"
+        },
+        {
+          "position": 56,
+          "ccd": "DGL"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "P15692"
+    },
+    {
+      "pdb_id": "7LL8",
+      "resolution": 2.31,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2021-02-17T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "P15692",
+      "receptor_desc": "Isoform L-VEGF189 of Vascular endothelial growth factor A",
+      "receptor_seq": "SGQNHHEVVKFMDVYQRSYCHPIETLVDIFQEYPDEIEYIFKPSCVPLMRCGGCCNDEGLECVPTEESNITMQIMRIKPHQGQHIGEMSFLQHNKCECRPKKD",
+      "peptide_chain": "D",
+      "peptide_desc": "RFX-V1",
+      "peptide_monomers": [
+        "DTH",
+        "DIL",
+        "DAS",
+        "DGN",
+        "DTR",
+        "DLE",
+        "DLE",
+        "DLY",
+        "DSG",
+        "DAL",
+        "DLY",
+        "DGL",
+        "DAS",
+        "DAL",
+        "DIL",
+        "DAL",
+        "DGL",
+        "DLE",
+        "DLY",
+        "DLY",
+        "DAL",
+        "GLY",
+        "DIL",
+        "DTH",
+        "DGL",
+        "DPR",
+        "DHI",
+        "DVA",
+        "DIL",
+        "DSN",
+        "DPN",
+        "DIL",
+        "DSG",
+        "DHI",
+        "DAL",
+        "DPR",
+        "DTY",
+        "DVA",
+        "DSN",
+        "DHI",
+        "DVA",
+        "DSG",
+        "GLY",
+        "DLE",
+        "DLY",
+        "DSG",
+        "DAL",
+        "DIL",
+        "DLE",
+        "DLY",
+        "DAL",
+        "DHI",
+        "DAL"
+      ],
+      "peptide_seq_1l": "TIDQWLLKNAKEDAIAELKKAGITEPHVISFINHAPYVSHVNGLKNAILKAHA",
+      "peptide_len": 53,
+      "peptide_n_d": 51,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 2,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DTH"
+        },
+        {
+          "position": 2,
+          "ccd": "DIL"
+        },
+        {
+          "position": 3,
+          "ccd": "DAS"
+        },
+        {
+          "position": 4,
+          "ccd": "DGN"
+        },
+        {
+          "position": 5,
+          "ccd": "DTR"
+        },
+        {
+          "position": 6,
+          "ccd": "DLE"
+        },
+        {
+          "position": 7,
+          "ccd": "DLE"
+        },
+        {
+          "position": 8,
+          "ccd": "DLY"
+        },
+        {
+          "position": 9,
+          "ccd": "DSG"
+        },
+        {
+          "position": 10,
+          "ccd": "DAL"
+        },
+        {
+          "position": 11,
+          "ccd": "DLY"
+        },
+        {
+          "position": 12,
+          "ccd": "DGL"
+        },
+        {
+          "position": 13,
+          "ccd": "DAS"
+        },
+        {
+          "position": 14,
+          "ccd": "DAL"
+        },
+        {
+          "position": 15,
+          "ccd": "DIL"
+        },
+        {
+          "position": 16,
+          "ccd": "DAL"
+        },
+        {
+          "position": 17,
+          "ccd": "DGL"
+        },
+        {
+          "position": 18,
+          "ccd": "DLE"
+        },
+        {
+          "position": 19,
+          "ccd": "DLY"
+        },
+        {
+          "position": 20,
+          "ccd": "DLY"
+        },
+        {
+          "position": 21,
+          "ccd": "DAL"
+        },
+        {
+          "position": 23,
+          "ccd": "DIL"
+        },
+        {
+          "position": 24,
+          "ccd": "DTH"
+        },
+        {
+          "position": 25,
+          "ccd": "DGL"
+        },
+        {
+          "position": 26,
+          "ccd": "DPR"
+        },
+        {
+          "position": 27,
+          "ccd": "DHI"
+        },
+        {
+          "position": 28,
+          "ccd": "DVA"
+        },
+        {
+          "position": 29,
+          "ccd": "DIL"
+        },
+        {
+          "position": 30,
+          "ccd": "DSN"
+        },
+        {
+          "position": 31,
+          "ccd": "DPN"
+        },
+        {
+          "position": 32,
+          "ccd": "DIL"
+        },
+        {
+          "position": 33,
+          "ccd": "DSG"
+        },
+        {
+          "position": 34,
+          "ccd": "DHI"
+        },
+        {
+          "position": 35,
+          "ccd": "DAL"
+        },
+        {
+          "position": 36,
+          "ccd": "DPR"
+        },
+        {
+          "position": 37,
+          "ccd": "DTY"
+        },
+        {
+          "position": 38,
+          "ccd": "DVA"
+        },
+        {
+          "position": 39,
+          "ccd": "DSN"
+        },
+        {
+          "position": 40,
+          "ccd": "DHI"
+        },
+        {
+          "position": 41,
+          "ccd": "DVA"
+        },
+        {
+          "position": 42,
+          "ccd": "DSG"
+        },
+        {
+          "position": 44,
+          "ccd": "DLE"
+        },
+        {
+          "position": 45,
+          "ccd": "DLY"
+        },
+        {
+          "position": 46,
+          "ccd": "DSG"
+        },
+        {
+          "position": 47,
+          "ccd": "DAL"
+        },
+        {
+          "position": 48,
+          "ccd": "DIL"
+        },
+        {
+          "position": 49,
+          "ccd": "DLE"
+        },
+        {
+          "position": 50,
+          "ccd": "DLY"
+        },
+        {
+          "position": 51,
+          "ccd": "DAL"
+        },
+        {
+          "position": 52,
+          "ccd": "DHI"
+        },
+        {
+          "position": 53,
+          "ccd": "DAL"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "P15692"
+    },
+    {
+      "pdb_id": "5NF0",
+      "resolution": 1.271,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2017-09-13T00:00:00Z",
+      "receptor_chain": "B",
+      "receptor_uniprot": "Q9HYN5",
+      "receptor_desc": "Fucose-binding lectin II (PA-IIL)",
+      "receptor_seq": "ATQGVFTLPANTRFGVTAFANSSGTQTVNVLVNNETAATFSGQSTNNAVIGTQVLNSGSSGKVQVQVSVNGRPSDLVSAQVILTNELNFALVGSEDGTDNDYNDAVVVINWPLG",
+      "peptide_chain": "E",
+      "peptide_desc": "CYD-TRP-TRD-LYS-LYD-LYS-LYD-LYS-TRD-TRP-CYD-GLY",
+      "peptide_monomers": [
+        "DCY",
+        "TRP",
+        "DTR",
+        "LYS",
+        "DLY",
+        "LYS",
+        "DLY",
+        "LYS",
+        "DTR",
+        "TRP",
+        "DCY"
+      ],
+      "peptide_seq_1l": "CWWKKKKKWWC",
+      "peptide_len": 11,
+      "peptide_n_d": 6,
+      "peptide_n_l": 5,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DCY"
+        },
+        {
+          "position": 3,
+          "ccd": "DTR"
+        },
+        {
+          "position": 5,
+          "ccd": "DLY"
+        },
+        {
+          "position": 7,
+          "ccd": "DLY"
+        },
+        {
+          "position": 9,
+          "ccd": "DTR"
+        },
+        {
+          "position": 11,
+          "ccd": "DCY"
+        }
+      ],
+      "peptide_has_caps": [
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q9HYN5"
+    },
+    {
+      "pdb_id": "6Q6X",
+      "resolution": 1.525,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2019-03-20T00:00:00Z",
+      "receptor_chain": "C",
+      "receptor_uniprot": "Q9HYN5",
+      "receptor_desc": "Fucose-binding lectin",
+      "receptor_seq": "ATQGVFTLPANTRFGVTAFANSSGTQTVNVLVNNETAATFSGQSTNNAVIGTQVLNSGSSGKVQVQVSVNGRPSDLVSAQVILTNELNFALVGSEDGTDNDYNDAVVVINWPLG",
+      "peptide_chain": "G",
+      "peptide_desc": "SB6",
+      "peptide_monomers": [
+        "DLY",
+        "DTY",
+        "DLY",
+        "DLY",
+        "DAL",
+        "DLE",
+        "DLY",
+        "DLY",
+        "DLE",
+        "DAL",
+        "DLY",
+        "DLE"
+      ],
+      "peptide_seq_1l": "KYKKALKKLAKL",
+      "peptide_len": 12,
+      "peptide_n_d": 12,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DLY"
+        },
+        {
+          "position": 2,
+          "ccd": "DTY"
+        },
+        {
+          "position": 3,
+          "ccd": "DLY"
+        },
+        {
+          "position": 4,
+          "ccd": "DLY"
+        },
+        {
+          "position": 5,
+          "ccd": "DAL"
+        },
+        {
+          "position": 6,
+          "ccd": "DLE"
+        },
+        {
+          "position": 7,
+          "ccd": "DLY"
+        },
+        {
+          "position": 8,
+          "ccd": "DLY"
+        },
+        {
+          "position": 9,
+          "ccd": "DLE"
+        },
+        {
+          "position": 10,
+          "ccd": "DAL"
+        },
+        {
+          "position": 11,
+          "ccd": "DLY"
+        },
+        {
+          "position": 12,
+          "ccd": "DLE"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q9HYN5"
+    },
+    {
+      "pdb_id": "6Q79",
+      "resolution": 2.009,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2019-03-20T00:00:00Z",
+      "receptor_chain": "C",
+      "receptor_uniprot": "Q9HYN5",
+      "receptor_desc": "Fucose-binding lectin",
+      "receptor_seq": "ATQGVFTLPANTRFGVTAFANSSGTQTVNVLVNNETAATFSGQSTNNAVIGTQVLNSGSSGKVQVQVSVNGRPSDLVSAQVILTNELNFALVGSEDGTDNDYNDAVVVINWPLG",
+      "peptide_chain": "G",
+      "peptide_desc": "SB4 incomplete",
+      "peptide_monomers": [
+        "DLY",
+        "DTY",
+        "DLY",
+        "DLY",
+        "DAL",
+        "DLE"
+      ],
+      "peptide_seq_1l": "KYKKAL",
+      "peptide_len": 6,
+      "peptide_n_d": 6,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DLY"
+        },
+        {
+          "position": 2,
+          "ccd": "DTY"
+        },
+        {
+          "position": 3,
+          "ccd": "DLY"
+        },
+        {
+          "position": 4,
+          "ccd": "DLY"
+        },
+        {
+          "position": 5,
+          "ccd": "DAL"
+        },
+        {
+          "position": 6,
+          "ccd": "DLE"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q9HYN5"
+    },
+    {
+      "pdb_id": "6Q8H",
+      "resolution": 1.707,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2019-03-20T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "Q9HYN5",
+      "receptor_desc": "Fucose-binding lectin",
+      "receptor_seq": "ATQGVFTLPANTRFGVTAFANSSGTQTVNVLVNNETAATFSGQSTNNAVIGTQVLNSGSSGKVQVQVSVNGRPSDLVSAQVILTNELNFALVGSEDGTDNDYNDAVVVINWPLG",
+      "peptide_chain": "B",
+      "peptide_desc": "SB10",
+      "peptide_monomers": [
+        "DLE",
+        "DLE",
+        "DLY",
+        "DAL",
+        "DLE",
+        "DLY",
+        "DLY",
+        "DLE",
+        "DAL",
+        "DLY",
+        "DLY",
+        "DTY",
+        "DLY"
+      ],
+      "peptide_seq_1l": "LLKALKKLAKKYK",
+      "peptide_len": 13,
+      "peptide_n_d": 13,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DLE"
+        },
+        {
+          "position": 2,
+          "ccd": "DLE"
+        },
+        {
+          "position": 3,
+          "ccd": "DLY"
+        },
+        {
+          "position": 4,
+          "ccd": "DAL"
+        },
+        {
+          "position": 5,
+          "ccd": "DLE"
+        },
+        {
+          "position": 6,
+          "ccd": "DLY"
+        },
+        {
+          "position": 7,
+          "ccd": "DLY"
+        },
+        {
+          "position": 8,
+          "ccd": "DLE"
+        },
+        {
+          "position": 9,
+          "ccd": "DAL"
+        },
+        {
+          "position": 10,
+          "ccd": "DLY"
+        },
+        {
+          "position": 11,
+          "ccd": "DLY"
+        },
+        {
+          "position": 12,
+          "ccd": "DTY"
+        },
+        {
+          "position": 13,
+          "ccd": "DLY"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q9HYN5"
+    },
+    {
+      "pdb_id": "8F14",
+      "resolution": 1.69,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2023-02-15T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "Q9UNE7",
+      "receptor_desc": "E3 ubiquitin-protein ligase CHIP",
+      "receptor_seq": "GASPSAQELKEQGNRLFVGRKYPEAAACYGRAITRNPLVAVYYTNRALCYLKMQQHEQALADCRRALELDGQSVKAHFFLGQCQLEMESYDEAIANLQRAYSLAKEQRLNFGDDIPSALRIAKKKRWNSIEERR",
+      "peptide_chain": "B",
+      "peptide_desc": "all-D Helicon Polypeptide H201",
+      "peptide_monomers": [
+        "DPR",
+        "DTR",
+        "DGL",
+        "DAS",
+        "DCY",
+        "DAL",
+        "DTR",
+        "DPN",
+        "DAL",
+        "DTR",
+        "DAL",
+        "DCY",
+        "DTY",
+        "DSG",
+        "DIL"
+      ],
+      "peptide_seq_1l": "PWEDCAWFAWACYNI",
+      "peptide_len": 15,
+      "peptide_n_d": 15,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DPR"
+        },
+        {
+          "position": 2,
+          "ccd": "DTR"
+        },
+        {
+          "position": 3,
+          "ccd": "DGL"
+        },
+        {
+          "position": 4,
+          "ccd": "DAS"
+        },
+        {
+          "position": 5,
+          "ccd": "DCY"
+        },
+        {
+          "position": 6,
+          "ccd": "DAL"
+        },
+        {
+          "position": 7,
+          "ccd": "DTR"
+        },
+        {
+          "position": 8,
+          "ccd": "DPN"
+        },
+        {
+          "position": 9,
+          "ccd": "DAL"
+        },
+        {
+          "position": 10,
+          "ccd": "DTR"
+        },
+        {
+          "position": 11,
+          "ccd": "DAL"
+        },
+        {
+          "position": 12,
+          "ccd": "DCY"
+        },
+        {
+          "position": 13,
+          "ccd": "DTY"
+        },
+        {
+          "position": 14,
+          "ccd": "DSG"
+        },
+        {
+          "position": 15,
+          "ccd": "DIL"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE",
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q9UNE7"
+    },
+    {
+      "pdb_id": "8F15",
+      "resolution": 1.73,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2023-02-15T00:00:00Z",
+      "receptor_chain": "C",
+      "receptor_uniprot": "Q9UNE7",
+      "receptor_desc": "E3 ubiquitin-protein ligase CHIP",
+      "receptor_seq": "GASPSAQELKEQGNRLFVGRKYPEAAACYGRAITRNPLVAVYYTNRALCYLKMQQHEQALADCRRALELDGQSVKAHFFLGQCQLEMESYDEAIANLQRAYSLAKEQRLNFGDDIPSALRIAKKKRWNSIEERR",
+      "peptide_chain": "F",
+      "peptide_desc": "all-D Helicon Polypeptide H202",
+      "peptide_monomers": [
+        "DPR",
+        "DTR",
+        "DTR",
+        "DGL",
+        "DCY",
+        "DLE",
+        "DSN",
+        "DGN",
+        "DAL",
+        "DAS",
+        "DAS",
+        "DCY",
+        "DAS",
+        "DPN",
+        "DAR"
+      ],
+      "peptide_seq_1l": "PWWECLSQADDCDFR",
+      "peptide_len": 15,
+      "peptide_n_d": 15,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DPR"
+        },
+        {
+          "position": 2,
+          "ccd": "DTR"
+        },
+        {
+          "position": 3,
+          "ccd": "DTR"
+        },
+        {
+          "position": 4,
+          "ccd": "DGL"
+        },
+        {
+          "position": 5,
+          "ccd": "DCY"
+        },
+        {
+          "position": 6,
+          "ccd": "DLE"
+        },
+        {
+          "position": 7,
+          "ccd": "DSN"
+        },
+        {
+          "position": 8,
+          "ccd": "DGN"
+        },
+        {
+          "position": 9,
+          "ccd": "DAL"
+        },
+        {
+          "position": 10,
+          "ccd": "DAS"
+        },
+        {
+          "position": 11,
+          "ccd": "DAS"
+        },
+        {
+          "position": 12,
+          "ccd": "DCY"
+        },
+        {
+          "position": 13,
+          "ccd": "DAS"
+        },
+        {
+          "position": 14,
+          "ccd": "DPN"
+        },
+        {
+          "position": 15,
+          "ccd": "DAR"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE",
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q9UNE7"
+    },
+    {
+      "pdb_id": "8F16",
+      "resolution": 1.56,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2023-02-15T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "Q9UNE7",
+      "receptor_desc": "E3 ubiquitin-protein ligase CHIP",
+      "receptor_seq": "GASPSAQELKEQGNRLFVGRKYPEAAACYGRAITRNPLVAVYYTNRALCYLKMQQHEQALADCRRALELDGQSVKAHFFLGQCQLEMESYDEAIANLQRAYSLAKEQRLNFGDDIPSALRIAKKKRWNSIEERR",
+      "peptide_chain": "C",
+      "peptide_desc": "all-D Helicon Polypeptide H203",
+      "peptide_monomers": [
+        "DPR",
+        "DHI",
+        "DGL",
+        "MED",
+        "DCY",
+        "DTY",
+        "DTR",
+        "DAL",
+        "DAS",
+        "DAL",
+        "DTY",
+        "DCY",
+        "DAR",
+        "DTY",
+        "DSN"
+      ],
+      "peptide_seq_1l": "PHEMCYWADAYCRYS",
+      "peptide_len": 15,
+      "peptide_n_d": 15,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DPR"
+        },
+        {
+          "position": 2,
+          "ccd": "DHI"
+        },
+        {
+          "position": 3,
+          "ccd": "DGL"
+        },
+        {
+          "position": 4,
+          "ccd": "MED"
+        },
+        {
+          "position": 5,
+          "ccd": "DCY"
+        },
+        {
+          "position": 6,
+          "ccd": "DTY"
+        },
+        {
+          "position": 7,
+          "ccd": "DTR"
+        },
+        {
+          "position": 8,
+          "ccd": "DAL"
+        },
+        {
+          "position": 9,
+          "ccd": "DAS"
+        },
+        {
+          "position": 10,
+          "ccd": "DAL"
+        },
+        {
+          "position": 11,
+          "ccd": "DTY"
+        },
+        {
+          "position": 12,
+          "ccd": "DCY"
+        },
+        {
+          "position": 13,
+          "ccd": "DAR"
+        },
+        {
+          "position": 14,
+          "ccd": "DTY"
+        },
+        {
+          "position": 15,
+          "ccd": "DSN"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE",
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q9UNE7"
+    },
+    {
+      "pdb_id": "8F17",
+      "resolution": 2.21,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2023-02-15T00:00:00Z",
+      "receptor_chain": "B",
+      "receptor_uniprot": "Q9UNE7",
+      "receptor_desc": "E3 ubiquitin-protein ligase CHIP",
+      "receptor_seq": "GASPSAQELKEQGNRLFVGRKYPEAAACYGRAITRNPLVAVYYTNRALCYLKMQQHEQALADCRRALELDGQSVKAHFFLGQCQLEMESYDEAIANLQRAYSLAKEQRLNFGDDIPSALRIAKKKRWNSIEERR",
+      "peptide_chain": "D",
+      "peptide_desc": "all-D Helicon Polypeptide H204",
+      "peptide_monomers": [
+        "DPR",
+        "DLE",
+        "DAS",
+        "DLE",
+        "DCY",
+        "DTY",
+        "DTR",
+        "DAL",
+        "DSN",
+        "DLE",
+        "DHI",
+        "DCY",
+        "DIL",
+        "DVA",
+        "DSN"
+      ],
+      "peptide_seq_1l": "PLDLCYWASLHCIVS",
+      "peptide_len": 15,
+      "peptide_n_d": 15,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 0,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DPR"
+        },
+        {
+          "position": 2,
+          "ccd": "DLE"
+        },
+        {
+          "position": 3,
+          "ccd": "DAS"
+        },
+        {
+          "position": 4,
+          "ccd": "DLE"
+        },
+        {
+          "position": 5,
+          "ccd": "DCY"
+        },
+        {
+          "position": 6,
+          "ccd": "DTY"
+        },
+        {
+          "position": 7,
+          "ccd": "DTR"
+        },
+        {
+          "position": 8,
+          "ccd": "DAL"
+        },
+        {
+          "position": 9,
+          "ccd": "DSN"
+        },
+        {
+          "position": 10,
+          "ccd": "DLE"
+        },
+        {
+          "position": 11,
+          "ccd": "DHI"
+        },
+        {
+          "position": 12,
+          "ccd": "DCY"
+        },
+        {
+          "position": 13,
+          "ccd": "DIL"
+        },
+        {
+          "position": 14,
+          "ccd": "DVA"
+        },
+        {
+          "position": 15,
+          "ccd": "DSN"
+        }
+      ],
+      "peptide_has_caps": [
+        "ACE",
+        "NH2"
+      ],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q9UNE7"
+    },
+    {
+      "pdb_id": "5N8W",
+      "resolution": 1.1,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2017-10-04T00:00:00Z",
+      "receptor_chain": "A",
+      "receptor_uniprot": "P22629",
+      "receptor_desc": "Streptavidin",
+      "receptor_seq": "MRKIVVAAIAVSLTTVSITASASADPSKDSKAQVSAAEAGITGTWYNQLGSTFIVTAGADGALTGTYESAVGNAESRYVLTGRYDSAPATDGSGTALGWTVAWKNNYRNAHSATTWSGQYVGGAEARINTQWLLTSGTTEANAWKSTLVGHDTFTKVKPSAASIDAAKKAGVNNGNPLDAVQQ",
+      "peptide_chain": "D",
+      "peptide_desc": "GLY-GLY-DTR-DHI-DAS-DGL-DAL-DTH-DTR-DLY",
+      "peptide_monomers": [
+        "GLY",
+        "GLY",
+        "DTR",
+        "DHI",
+        "DAS",
+        "DGL",
+        "DAL",
+        "DTH",
+        "DTR",
+        "DLY",
+        "DPR",
+        "GLY",
+        "LEU",
+        "TYR"
+      ],
+      "peptide_seq_1l": "GGWHDEATWKPGLY",
+      "peptide_len": 14,
+      "peptide_n_d": 9,
+      "peptide_n_l": 2,
+      "peptide_n_gly": 3,
+      "peptide_modifications": [
+        {
+          "position": 3,
+          "ccd": "DTR"
+        },
+        {
+          "position": 4,
+          "ccd": "DHI"
+        },
+        {
+          "position": 5,
+          "ccd": "DAS"
+        },
+        {
+          "position": 6,
+          "ccd": "DGL"
+        },
+        {
+          "position": 7,
+          "ccd": "DAL"
+        },
+        {
+          "position": 8,
+          "ccd": "DTH"
+        },
+        {
+          "position": 9,
+          "ccd": "DTR"
+        },
+        {
+          "position": 10,
+          "ccd": "DLY"
+        },
+        {
+          "position": 11,
+          "ccd": "DPR"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "P22629"
+    },
+    {
+      "pdb_id": "1ZEA",
+      "resolution": 1.78,
+      "method": "X-RAY DIFFRACTION",
+      "release_date": "2006-04-04T00:00:00Z",
+      "receptor_chain": "H",
+      "receptor_uniprot": "Q921A6",
+      "receptor_desc": "monoclonal anti-cholera toxin IGG1 KAPPA antibody, H chain",
+      "receptor_seq": "QIQLVQSGPELKTPGETVRISCKASGYTFTTYGMSWVKQTPGKGFKWMGWINTYSGVPTYADDFKGRFAFSLETSASTAYLQINNLKNEDTATYFCARRSWYFDVWGTGTTVTVSSAKTTPPSVYPLAPGSAAQTNSMVTLGCLVKGYFPEPVTVTWNSGSLSSGVHTFPAVLQSDLYTLSSSVTVPSSTWPSQTVTCNVAHPASSTKVDKKIVPR",
+      "peptide_chain": "A",
+      "peptide_desc": "short synthetic D-amino acid peptide D2",
+      "peptide_monomers": [
+        "DVA",
+        "DPR",
+        "GLY",
+        "DSN",
+        "DGN",
+        "DHI",
+        "DTY",
+        "DAS",
+        "DSN"
+      ],
+      "peptide_seq_1l": "VPGSQHYDS",
+      "peptide_len": 9,
+      "peptide_n_d": 8,
+      "peptide_n_l": 0,
+      "peptide_n_gly": 1,
+      "peptide_modifications": [
+        {
+          "position": 1,
+          "ccd": "DVA"
+        },
+        {
+          "position": 2,
+          "ccd": "DPR"
+        },
+        {
+          "position": 4,
+          "ccd": "DSN"
+        },
+        {
+          "position": 5,
+          "ccd": "DGN"
+        },
+        {
+          "position": 6,
+          "ccd": "DHI"
+        },
+        {
+          "position": 7,
+          "ccd": "DTY"
+        },
+        {
+          "position": 8,
+          "ccd": "DAS"
+        },
+        {
+          "position": 9,
+          "ccd": "DSN"
+        }
+      ],
+      "peptide_has_caps": [],
+      "is_cyclic": false,
+      "has_disulfide": false,
+      "receptor_cluster": "Q921A6"
+    }
+  ]
+}

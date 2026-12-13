@@ -1,0 +1,398 @@
+{
+  "ChiralBench-150": {
+    "single": {
+      "n_cliffs": 150,
+      "full150": {
+        "n": 150,
+        "hits": "106/150",
+        "acc": 0.7067,
+        "acc_95ci": [
+          0.6267,
+          0.78
+        ],
+        "binom_p": 4.399452761880553e-07,
+        "wilcoxon_p": 4.420447446385149e-07
+      },
+      "core51": {
+        "n": 51,
+        "hits": "40/51",
+        "acc": 0.7843,
+        "acc_95ci": [
+          0.6667,
+          0.902
+        ],
+        "binom_p": 5.703811637403078e-05,
+        "wilcoxon_p": 0.00022149681729507657
+      },
+      "new99": {
+        "n": 99,
+        "hits": "66/99",
+        "acc": 0.6667,
+        "acc_95ci": [
+          0.5758,
+          0.7576
+        ],
+        "binom_p": 0.0011852314254676957,
+        "wilcoxon_p": 0.0003332014297350648
+      }
+    },
+    "chiral_head": {
+      "n_cliffs": 150,
+      "full150": {
+        "n": 150,
+        "hits": "113/150",
+        "acc": 0.7533,
+        "acc_95ci": [
+          0.68,
+          0.82
+        ],
+        "binom_p": 3.830070299438247e-10,
+        "wilcoxon_p": 5.494177752333156e-08
+      },
+      "core51": {
+        "n": 51,
+        "hits": "42/51",
+        "acc": 0.8235,
+        "acc_95ci": [
+          0.7059,
+          0.9216
+        ],
+        "binom_p": 3.3888279489246997e-06,
+        "wilcoxon_p": 4.199780249652194e-05
+      },
+      "new99": {
+        "n": 99,
+        "hits": "71/99",
+        "acc": 0.7172,
+        "acc_95ci": [
+          0.6263,
+          0.798
+        ],
+        "binom_p": 1.8257600947585227e-05,
+        "wilcoxon_p": 0.00015905168286792852
+      }
+    }
+  },
+  "Temporal-140": {
+    "single": {
+      "n_pairs": 140,
+      "ranking_all_5bins": {
+        "n": 140,
+        "hits": "73/140",
+        "acc": 0.5214,
+        "acc_95ci": [
+          0.4357,
+          0.6071
+        ],
+        "binom_p": 0.6727565036145107,
+        "wilcoxon_p": 0.6279194215683213,
+        "mean_em": 0.0102
+      },
+      "ranking_ge20x_bin4_bin5": {
+        "n": 64,
+        "hits": "34/64",
+        "acc": 0.5312,
+        "acc_95ci": [
+          0.4062,
+          0.6562
+        ],
+        "binom_p": 0.7079807541347641,
+        "wilcoxon_p": 0.3355471834682021,
+        "mean_em": 0.0387
+      },
+      "ranking_ge100x_bin5": {
+        "n": 29,
+        "hits": "13/29",
+        "acc": 0.4483,
+        "acc_95ci": [
+          0.2759,
+          0.6207
+        ],
+        "binom_p": 0.711071103811264,
+        "wilcoxon_p": 0.7332091443240643,
+        "mean_em": -0.011
+      },
+      "subgroups_ge20x": {
+        "enantiomers": {
+          "n": 32,
+          "hits": "16/32",
+          "acc": 0.5,
+          "acc_95ci": [
+            0.343,
+            0.6562
+          ],
+          "binom_p": 1.0,
+          "wilcoxon_p": 0.7190234316512942,
+          "mean_em": 0.0292
+        },
+        "epimers": {
+          "n": 32,
+          "hits": "18/32",
+          "acc": 0.5625,
+          "acc_95ci": [
+            0.4055,
+            0.7188
+          ],
+          "binom_p": 0.5966148958541453,
+          "wilcoxon_p": 0.2781296819448471,
+          "mean_em": 0.0482
+        },
+        "single_chiral": {
+          "n": 24,
+          "hits": "12/24",
+          "acc": 0.5,
+          "acc_95ci": [
+            0.2917,
+            0.7083
+          ],
+          "binom_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "mean_em": -0.0074
+        },
+        "multi_chiral": {
+          "n": 40,
+          "hits": "22/40",
+          "acc": 0.55,
+          "acc_95ci": [
+            0.4,
+            0.7
+          ],
+          "binom_p": 0.6358280026288412,
+          "wilcoxon_p": 0.17869641572360706,
+          "mean_em": 0.0663
+        },
+        "direct_Ki_Kd": {
+          "n": 9,
+          "hits": "7/9",
+          "acc": 0.7778,
+          "acc_95ci": [
+            0.4444,
+            1.0
+          ],
+          "binom_p": 0.1796875,
+          "wilcoxon_p": 0.42578125,
+          "mean_em": 0.0135
+        },
+        "IC50": {
+          "n": 55,
+          "hits": "27/55",
+          "acc": 0.4909,
+          "acc_95ci": [
+            0.3636,
+            0.6182
+          ],
+          "binom_p": 1.0,
+          "wilcoxon_p": 0.38814270878317314,
+          "mean_em": 0.0428
+        }
+      },
+      "per_bin": {
+        "bin1_flat": {
+          "n": 24,
+          "mean_abs_exp": 0.099,
+          "mean_abs_pred": 0.2516,
+          "median_abs_pred": 0.1641,
+          "hits": "12/24",
+          "dir_acc": 0.5,
+          "mae": 0.2575
+        },
+        "bin2_mild": {
+          "n": 24,
+          "mean_abs_exp": 0.35,
+          "mean_abs_pred": 0.2348,
+          "median_abs_pred": 0.1655,
+          "hits": "12/24",
+          "dir_acc": 0.5,
+          "mae": 0.3971
+        },
+        "bin3_moderate": {
+          "n": 28,
+          "mean_abs_exp": 0.9747,
+          "mean_abs_pred": 0.2235,
+          "median_abs_pred": 0.1617,
+          "hits": "15/28",
+          "dir_acc": 0.5357,
+          "mae": 1.04
+        },
+        "bin4_strong": {
+          "n": 35,
+          "mean_abs_exp": 1.5977,
+          "mean_abs_pred": 0.2236,
+          "median_abs_pred": 0.2216,
+          "hits": "21/35",
+          "dir_acc": 0.6,
+          "mae": 1.5179
+        },
+        "bin5_cliff": {
+          "n": 29,
+          "mean_abs_exp": 2.312,
+          "mean_abs_pred": 0.2922,
+          "median_abs_pred": 0.2291,
+          "hits": "13/29",
+          "dir_acc": 0.4483,
+          "mae": 2.323
+        }
+      }
+    },
+    "chiral_head": {
+      "n_pairs": 140,
+      "ranking_all_5bins": {
+        "n": 140,
+        "hits": "77/140",
+        "acc": 0.55,
+        "acc_95ci": [
+          0.4714,
+          0.6357
+        ],
+        "binom_p": 0.27184203624171277,
+        "wilcoxon_p": 0.6279194215683213,
+        "mean_em": -0.0027
+      },
+      "ranking_ge20x_bin4_bin5": {
+        "n": 64,
+        "hits": "39/64",
+        "acc": 0.6094,
+        "acc_95ci": [
+          0.4844,
+          0.7188
+        ],
+        "binom_p": 0.10342187831608088,
+        "wilcoxon_p": 0.3158002135579322,
+        "mean_em": 0.0106
+      },
+      "ranking_ge100x_bin5": {
+        "n": 29,
+        "hits": "17/29",
+        "acc": 0.5862,
+        "acc_95ci": [
+          0.4138,
+          0.7586
+        ],
+        "binom_p": 0.45825831964612007,
+        "wilcoxon_p": 0.608884047716856,
+        "mean_em": 0.0031
+      },
+      "subgroups_ge20x": {
+        "enantiomers": {
+          "n": 32,
+          "hits": "21/32",
+          "acc": 0.6562,
+          "acc_95ci": [
+            0.5,
+            0.8125
+          ],
+          "binom_p": 0.11018416518345475,
+          "wilcoxon_p": 0.2539480281993747,
+          "mean_em": 0.0269
+        },
+        "epimers": {
+          "n": 32,
+          "hits": "18/32",
+          "acc": 0.5625,
+          "acc_95ci": [
+            0.375,
+            0.7188
+          ],
+          "binom_p": 0.5966148958541453,
+          "wilcoxon_p": 0.8900027303025126,
+          "mean_em": -0.0057
+        },
+        "single_chiral": {
+          "n": 24,
+          "hits": "14/24",
+          "acc": 0.5833,
+          "acc_95ci": [
+            0.375,
+            0.7917
+          ],
+          "binom_p": 0.5412561893463135,
+          "wilcoxon_p": 0.9218088388442993,
+          "mean_em": -0.0272
+        },
+        "multi_chiral": {
+          "n": 40,
+          "hits": "25/40",
+          "acc": 0.625,
+          "acc_95ci": [
+            0.475,
+            0.775
+          ],
+          "binom_p": 0.1538599441628321,
+          "wilcoxon_p": 0.2424468300960143,
+          "mean_em": 0.0332
+        },
+        "direct_Ki_Kd": {
+          "n": 9,
+          "hits": "6/9",
+          "acc": 0.6667,
+          "acc_95ci": [
+            0.3333,
+            0.8889
+          ],
+          "binom_p": 0.5078125,
+          "wilcoxon_p": 0.734375,
+          "mean_em": -0.0166
+        },
+        "IC50": {
+          "n": 55,
+          "hits": "33/55",
+          "acc": 0.6,
+          "acc_95ci": [
+            0.4727,
+            0.7273
+          ],
+          "binom_p": 0.1770013647703581,
+          "wilcoxon_p": 0.3269429198045223,
+          "mean_em": 0.015
+        }
+      },
+      "per_bin": {
+        "bin1_flat": {
+          "n": 24,
+          "mean_abs_exp": 0.099,
+          "mean_abs_pred": 0.2002,
+          "median_abs_pred": 0.1075,
+          "hits": "14/24",
+          "dir_acc": 0.5833,
+          "mae": 0.2144
+        },
+        "bin2_mild": {
+          "n": 24,
+          "mean_abs_exp": 0.35,
+          "mean_abs_pred": 0.1925,
+          "median_abs_pred": 0.1114,
+          "hits": "12/24",
+          "dir_acc": 0.5,
+          "mae": 0.3909
+        },
+        "bin3_moderate": {
+          "n": 28,
+          "mean_abs_exp": 0.9747,
+          "mean_abs_pred": 0.1788,
+          "median_abs_pred": 0.111,
+          "hits": "12/28",
+          "dir_acc": 0.4286,
+          "mae": 1.0412
+        },
+        "bin4_strong": {
+          "n": 35,
+          "mean_abs_exp": 1.5977,
+          "mean_abs_pred": 0.1606,
+          "median_abs_pred": 0.1342,
+          "hits": "22/35",
+          "dir_acc": 0.6286,
+          "mae": 1.581
+        },
+        "bin5_cliff": {
+          "n": 29,
+          "mean_abs_exp": 2.312,
+          "mean_abs_pred": 0.2475,
+          "median_abs_pred": 0.177,
+          "hits": "17/29",
+          "dir_acc": 0.5862,
+          "mae": 2.3089
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: Please cite the accompanying paper when using MirrorBind.
+type: software
+title: MirrorBind
+repository-code: https://github.com/void-echo/MirrorBind
+license: MIT
+authors:
+- given-names: Ding
+  family-names: Wang
+  affiliation: New Laboratory of Pattern Recognition (NLPR), State Key Laboratory of Multimodal Artificial Intelligence
+    Systems (MAIS), Institute of Automation, Chinese Academy of Sciences, Beijing, China. School of Artificial Intelligence,
+    University of Chinese Academy of Sciences, Beijing, China
+- given-names: Junru
+  family-names: Jin
+  affiliation: School of Software, Shandong University, Jinan, China
+- given-names: Xuyang
+  family-names: Ma
+  affiliation: School of Advanced Interdisciplinary Sciences, University of Chinese Academy of Sciences, Beijing,
+    China. School of Chemical Sciences, University of Chinese Academy of Sciences, Beijing, China
+- given-names: Jianbo
+  family-names: Qiao
+  affiliation: School of Computer Software, Tianjin University, Tianjin 300350, China
+- given-names: Leyi
+  family-names: Wei
+  affiliation: Faculty of Applied Sciences, Macao Polytechnic University, Macao SAR, China. Engineering Research
+    Centre of Applied Technology on Machine Translation and Artificial Intelligence, Macao Polytechnic University,
+    Macao SAR, China
+- given-names: Shu
+  family-names: Wu
+  affiliation: New Laboratory of Pattern Recognition (NLPR), State Key Laboratory of Multimodal Artificial Intelligence
+    Systems (MAIS), Institute of Automation, Chinese Academy of Sciences, Beijing, China. School of Artificial Intelligence,
+    University of Chinese Academy of Sciences, Beijing, China
+- given-names: Qiang
+  family-names: Liu
+  affiliation: New Laboratory of Pattern Recognition (NLPR), State Key Laboratory of Multimodal Artificial Intelligence
+    Systems (MAIS), Institute of Automation, Chinese Academy of Sciences, Beijing, China. School of Artificial Intelligence,
+    University of Chinese Academy of Sciences, Beijing, China
+abstract: 'Code, affinity weights and benchmarks for the study “All-atom biomolecular foundation models learn biological
+  handedness, not 3D chirality”.'
+keywords:
+- chirality
+- molecular modeling
+- stereochemistry
+- protein-ligand binding
