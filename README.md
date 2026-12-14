@@ -2,11 +2,11 @@
 
 **All-atom biomolecular foundation models learn biological handedness, not 3D chirality**
 
-Ding Wang\*, Junru Jin\*, Xuyang Ma, Jianbo Qiao, Leyi Wei, Shu Wu<sup>#</sup>, Qiang Liu<sup>#</sup>
+Ding Wang\*, Junru Jin\*, Xuyang Ma, Dingshuo Chen, Jianbo Qiao, Leyi Wei, Shu Wu<sup>#</sup>, Qiang Liu<sup>#</sup>
 
 \* Equal contribution · <sup>#</sup> Corresponding authors
 
-**Preprint:** [Manuscript PDF (20 pages, inline figures)](paper/MirrorBind_preprint.pdf) · [Supplementary Information PDF (12 pages)](paper/MirrorBind_Supplementary_Information.pdf)
+**Preprint:** [Manuscript PDF (21 pages, inline figures)](paper/MirrorBind_preprint.pdf) · [Supplementary Information PDF (12 pages)](paper/MirrorBind_Supplementary_Information.pdf)
 
 MirrorBind asks whether a predicted complex still contains the stereoisomer that went into the model. It measures how unsteered predictions change handedness, intervenes during reverse diffusion, and scores the resulting geometry and binding affinity.
 
@@ -128,7 +128,7 @@ python -m mirrorbind.evaluate runs/aff/predictions/propranolol/propranolol_model
 
 | Location | Contents |
 | --- | --- |
-| [paper/](paper/) | Preprint manuscript PDF (20 pages, inline figures) and Supplementary Information PDF (12 pages) |
+| [paper/](paper/) | Preprint manuscript PDF (21 pages, inline figures) and Supplementary Information PDF (12 pages) |
 | [mirrorbind/](mirrorbind/) | Python package, input writers and command-line entry points |
 | [benchmarks/](benchmarks/README.md) | Eight manifests, split identifiers, sources and training-overlap filters |
 | [weights/](weights/README.md) | Five-fold MirrorBind-Aff checkpoint and SHA-256 |
@@ -141,7 +141,7 @@ The following bioRxiv citation template uses the manuscript title and author ord
 ```bibtex
 @article{wang2026mirrorbind,
   title = {All-atom biomolecular foundation models learn biological handedness, not 3D chirality},
-  author = {Wang, Ding and Jin, Junru and Ma, Xuyang and Qiao, Jianbo and Wei, Leyi and Wu, Shu and Liu, Qiang},
+  author = {Wang, Ding and Jin, Junru and Ma, Xuyang and Chen, Dingshuo and Qiao, Jianbo and Wei, Leyi and Wu, Shu and Liu, Qiang},
   journal = {bioRxiv},
   year = {2026}
 }
